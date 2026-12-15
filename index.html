@@ -1,0 +1,1984 @@
+<!DOCTYPE html>
+<html lang="id" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smansapa CyberLab — Kurikulum Bulan 3–4 (SMAN 1 Pacet)</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Font Awesome untuk Ikon -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            cyber: {
+              bg: '#0B1120',
+              card: '#111827',
+              cardHover: '#1E293B',
+              border: '#1F2937',
+              accent: '#10B981',
+              cyan: '#06B6D4',
+              purple: '#8B5CF6',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0B1120;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #1F2937;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #374151;
+    }
+
+    .tab-content {
+      animation: fadeIn 0.3s ease-out;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media print {
+      body * {
+        visibility: hidden;
+      }
+      #certificate-card, #certificate-card * {
+        visibility: visible;
+      }
+      #certificate-card {
+        position: fixed;
+        inset: 0;
+        margin: auto;
+        width: 100%;
+        max-width: 720px;
+        height: fit-content;
+        background: #0F172A !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
+  </style>
+</head>
+<body class="bg-cyber-bg text-slate-200 font-sans antialiased selection:bg-emerald-500/30 selection:text-emerald-200 min-h-screen flex flex-col">
+
+  <!-- ==================== HEADER & PROGRESS TRACKER ==================== -->
+  <header class="sticky top-0 z-40 bg-cyber-bg/95 backdrop-blur-md border-b border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+        
+        <!-- Logo SVG Kustom SMAN 1 Pacet & Identitas -->
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-3.5">
+            <div class="w-12 h-12 rounded-xl bg-slate-900 border border-amber-500/40 p-1 flex items-center justify-center shadow-lg shadow-emerald-500/10 shrink-0">
+              <svg viewBox="0 0 220 230" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-label="Logo SMAN 1 Pacet">
+                <defs>
+                  <path id="hdr34-text-arc" d="M 38,118 A 72,72 0 1,1 182,118" />
+                </defs>
+                <polygon points="110,8 206,74 176,192 44,192 14,74" fill="#7A1C32" stroke="#1E1B18" stroke-width="2.5"/>
+                <circle cx="110" cy="112" r="82" fill="#FEF3C7" stroke="#1E1B18" stroke-width="2"/>
+                <circle cx="110" cy="112" r="61" fill="#EA580C" stroke="#1E1B18" stroke-width="1.5"/>
+                <text font-size="11.2" font-weight="800" fill="#1E293B" font-family="Inter, sans-serif" letter-spacing="0.4">
+                  <textPath href="#hdr34-text-arc" startOffset="50%" text-anchor="middle">SMA NEGERI 1 PACET KAB. MOJOKERTO</textPath>
+                </text>
+                <polygon points="110,59 114,70 126,70 116,77 120,88 110,81 100,88 104,77 94,70 106,70" fill="#FACC15" stroke="#B45309" stroke-width="0.8"/>
+                <g fill="#DC2626" stroke="#FFFFFF" stroke-width="1.1">
+                  <rect x="85" y="92" width="11" height="8"/><rect x="80" y="106" width="16" height="6"/><rect x="74" y="118" width="22" height="6"/><rect x="65" y="136" width="31" height="6"/><rect x="52" y="156" width="44" height="7"/>
+                  <rect x="124" y="92" width="11" height="8"/><rect x="124" y="106" width="16" height="6"/><rect x="124" y="118" width="22" height="6"/><rect x="124" y="136" width="31" height="6"/><rect x="124" y="156" width="44" height="7"/>
+                </g>
+                <text x="110" y="170" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800" font-family="Inter, sans-serif">2003</text>
+                <rect x="84" y="175" width="52" height="4" fill="#15803D"/><rect x="78" y="180" width="64" height="4" fill="#15803D"/><rect x="72" y="185" width="76" height="4" fill="#15803D"/>
+                <path d="M 42,191 Q 110,198 178,191 L 178,213 Q 110,220 42,213 Z" fill="#FACC15" stroke="#1E1B18" stroke-width="1.6"/>
+                <text x="110" y="207" text-anchor="middle" fill="#1E293B" font-size="9.5" font-weight="800" font-family="Inter, sans-serif">WIDYA DHARMA KRIYA</text>
+              </svg>
+            </div>
+            <div>
+              <div class="flex flex-wrap items-center gap-2">
+                <h1 class="text-lg sm:text-xl font-extrabold tracking-tight text-white">Smansapa <span class="text-purple-400">CyberLab</span></h1>
+                <span class="text-[11px] font-mono uppercase tracking-wider px-2 py-0.5 rounded-full bg-purple-500/15 text-purple-300 border border-purple-500/30">Bulan 3–4</span>
+              </div>
+              <p class="text-xs text-slate-400">Minggu 9–16: Web Security, Kriptografi & Pengenalan CTF</p>
+            </div>
+          </div>
+
+          <!-- Tombol Reset Mobile -->
+          <button onclick="openResetModal()" class="md:hidden text-xs text-slate-400 hover:text-rose-400 px-2.5 py-1.5 rounded-lg border border-slate-800 transition" title="Reset Progres">
+            <i class="fa-solid fa-rotate-left"></i>
+          </button>
+        </div>
+
+        <!-- Global Progress Tracker + Tombol Sertifikat -->
+        <div class="flex items-center gap-3 bg-slate-900/90 border border-slate-800 rounded-xl px-4 py-2.5 shadow-inner">
+          <div class="flex-1 min-w-[170px] sm:min-w-[220px]">
+            <div class="flex items-center justify-between text-xs mb-1.5">
+              <span class="font-medium text-slate-300 flex items-center gap-1.5">
+                <i class="fa-solid fa-chart-line text-purple-400"></i> Progres Bulan 3–4
+              </span>
+              <span id="global-progress-text" class="font-mono font-bold text-purple-400">0% (0/20)</span>
+            </div>
+            <div class="w-full h-2 bg-slate-800 rounded-full overflow-hidden">
+              <div id="global-progress-bar" class="h-full bg-gradient-to-r from-purple-500 via-cyan-400 to-emerald-400 rounded-full transition-all duration-500" style="width: 0%"></div>
+            </div>
+          </div>
+          
+          <button onclick="openCertModal()" class="flex items-center gap-1.5 text-xs font-semibold bg-amber-500/15 hover:bg-amber-500/25 text-amber-300 border border-amber-500/30 px-3 py-1.5 rounded-lg transition shrink-0" title="Lihat / Cetak Sertifikat Kelulusan">
+            <i class="fa-solid fa-award"></i>
+            <span>Sertifikat</span>
+          </button>
+
+          <button onclick="openResetModal()" class="hidden md:flex items-center gap-1.5 text-xs text-slate-400 hover:text-rose-400 px-2.5 py-1.5 rounded-lg hover:bg-slate-800/80 transition shrink-0" title="Ulangi semua progres dari awal">
+            <i class="fa-solid fa-rotate-left"></i>
+            <span>Reset</span>
+          </button>
+        </div>
+
+      </div>
+
+      <!-- Navigasi Modul Utama -->
+      <nav class="flex gap-2 mt-4 overflow-x-auto pb-1" aria-label="Navigasi Modul">
+        <button id="tab-btn-websec" onclick="switchTab('websec')" class="tab-btn flex items-center gap-2.5 px-4 py-2.5 rounded-xl text-sm font-semibold transition-all whitespace-nowrap bg-purple-500/15 text-purple-300 border border-purple-500/40 shadow-sm">
+          <i class="fa-solid fa-bug"></i>
+          <span>Bulan 3 (Minggu 9–12): Web Security & Simulator OWASP</span>
+          <span id="badge-mod3" class="text-xs font-mono px-2 py-0.5 rounded-full bg-slate-900 text-purple-400">0/10</span>
+        </button>
+
+        <button id="tab-btn-ctf" onclick="switchTab('ctf')" class="tab-btn flex items-center gap-2.5 px-4 py-2.5 rounded-xl text-sm font-semibold transition-all whitespace-nowrap bg-slate-900/60 text-slate-400 border border-slate-800 hover:text-slate-200 hover:border-slate-700">
+          <i class="fa-solid fa-flag"></i>
+          <span>Bulan 4 (Minggu 13–16): Kriptografi & 10 Lab CTF</span>
+          <span id="badge-mod4" class="text-xs font-mono px-2 py-0.5 rounded-full bg-slate-900 text-slate-400">0/10</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ==================== MAIN CONTENT CONTAINER ==================== -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8">
+
+    <!-- ================================================================ -->
+    <!-- BULAN 3 (MINGGU 9–12): WEB SECURITY & OWASP TOP 10               -->
+    <!-- ================================================================ -->
+    <section id="section-websec" class="tab-content space-y-8">
+      
+      <!-- Banner Pengantar Bulan 3 -->
+      <div class="bg-gradient-to-r from-slate-900 via-slate-900 to-purple-950/35 border border-slate-800 rounded-2xl p-6 sm:p-8 relative overflow-hidden">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6 relative z-10">
+          <div class="max-w-3xl">
+            <span class="inline-flex items-center gap-2 text-xs font-mono text-purple-400 bg-purple-500/10 border border-purple-500/20 px-3 py-1 rounded-full mb-3">
+              <i class="fa-solid fa-shield-virus"></i> BULAN 3 • PERTEMUAN MINGGU 9 – 12
+            </span>
+            <h2 class="text-2xl sm:text-3xl font-bold text-white mb-3">Keamanan Aplikasi Web & Celah OWASP Top 10</h2>
+            <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+              Lanjutan kurikulum ekstrakurikuler <strong>CyberSecurity Smansapa (SMAN 1 Pacet)</strong>. Pelajari bagaimana aplikasi web menyimpan sesi pengguna, bagaimana celah keamanan seperti <em>SQL Injection</em>, <em>XSS</em>, dan <em>IDOR</em> terjadi akibat kelalaian validasi kode, serta cara memperbaikinya secara etis!
+            </p>
+          </div>
+
+          <!-- Emblem SVG Kustom Sekolah pada Banner -->
+          <div class="hidden sm:flex flex-col items-center justify-center bg-slate-950/75 border border-slate-800 rounded-2xl p-4 shrink-0 text-center min-w-[175px]">
+            <svg viewBox="0 0 220 230" class="w-20 h-20 mb-2 drop-shadow-md" xmlns="http://www.w3.org/2000/svg" aria-label="Logo SMAN 1 Pacet">
+              <defs>
+                <path id="bnr34-text-arc" d="M 38,118 A 72,72 0 1,1 182,118" />
+              </defs>
+              <polygon points="110,8 206,74 176,192 44,192 14,74" fill="#7A1C32" stroke="#1E1B18" stroke-width="2.5"/>
+              <circle cx="110" cy="112" r="82" fill="#FEF3C7" stroke="#1E1B18" stroke-width="2"/>
+              <circle cx="110" cy="112" r="61" fill="#EA580C" stroke="#1E1B18" stroke-width="1.5"/>
+              <text font-size="11.2" font-weight="800" fill="#1E293B" font-family="Inter, sans-serif" letter-spacing="0.4">
+                <textPath href="#bnr34-text-arc" startOffset="50%" text-anchor="middle">SMA NEGERI 1 PACET KAB. MOJOKERTO</textPath>
+              </text>
+              <g stroke="#FFFFFF" stroke-width="1.6" opacity="0.9">
+                <line x1="110" y1="54" x2="110" y2="96"/><line x1="89" y1="75" x2="131" y2="75"/>
+                <line x1="95" y1="60" x2="125" y2="90"/><line x1="125" y1="60" x2="95" y2="90"/>
+                <line x1="91" y1="66" x2="129" y2="84"/><line x1="129" y1="66" x2="91" y2="84"/>
+                <line x1="101" y1="56" x2="119" y2="94"/><line x1="119" y1="56" x2="101" y2="94"/>
+              </g>
+              <polygon points="110,59 114,70 126,70 116,77 120,88 110,81 100,88 104,77 94,70 106,70" fill="#FACC15" stroke="#B45309" stroke-width="0.8"/>
+              <g fill="#DC2626" stroke="#FFFFFF" stroke-width="1.1">
+                <rect x="85" y="92" width="11" height="8"/><rect x="83" y="100" width="13" height="6"/>
+                <rect x="80" y="106" width="16" height="6"/><rect x="77" y="112" width="19" height="6"/>
+                <rect x="74" y="118" width="22" height="6"/><rect x="71" y="124" width="25" height="6"/>
+                <rect x="68" y="130" width="28" height="6"/><rect x="65" y="136" width="31" height="6"/>
+                <rect x="60" y="142" width="36" height="7"/><rect x="56" y="149" width="40" height="7"/>
+                <rect x="52" y="156" width="44" height="7"/>
+                <rect x="124" y="92" width="11" height="8"/><rect x="124" y="100" width="13" height="6"/>
+                <rect x="124" y="106" width="16" height="6"/><rect x="124" y="112" width="19" height="6"/>
+                <rect x="124" y="118" width="22" height="6"/><rect x="124" y="124" width="25" height="6"/>
+                <rect x="124" y="130" width="28" height="6"/><rect x="124" y="136" width="31" height="6"/>
+                <rect x="124" y="142" width="36" height="7"/><rect x="124" y="149" width="40" height="7"/>
+                <rect x="124" y="156" width="44" height="7"/>
+              </g>
+              <text x="110" y="170" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800" font-family="Inter, sans-serif">2003</text>
+              <rect x="84" y="175" width="52" height="4" fill="#15803D" stroke="#FFFFFF" stroke-width="0.7"/>
+              <rect x="78" y="180" width="64" height="4" fill="#15803D" stroke="#FFFFFF" stroke-width="0.7"/>
+              <rect x="72" y="185" width="76" height="4" fill="#15803D" stroke="#FFFFFF" stroke-width="0.7"/>
+              <polygon points="16,184 46,191 46,211 16,205 25,195" fill="#EAB308" stroke="#1E1B18" stroke-width="1.5"/>
+              <polygon points="204,184 174,191 174,211 204,205 195,195" fill="#EAB308" stroke="#1E1B18" stroke-width="1.5"/>
+              <path d="M 42,191 Q 110,198 178,191 L 178,213 Q 110,220 42,213 Z" fill="#FACC15" stroke="#1E1B18" stroke-width="1.6"/>
+              <text x="110" y="207" text-anchor="middle" fill="#1E293B" font-size="9.5" font-weight="800" font-family="Inter, sans-serif" letter-spacing="0.3">WIDYA DHARMA KRIYA</text>
+            </svg>
+            <span class="text-xs font-bold text-white tracking-wide">SMAN 1 PACET</span>
+            <span class="text-[10px] font-mono text-purple-400 mt-0.5">SMANSAPA CYBER</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3.1 Materi Mingguan (Minggu 9-10 & Minggu 11-12) -->
+      <div class="space-y-6">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <h3 class="text-lg font-bold text-white flex items-center gap-2">
+            <span class="w-7 h-7 rounded-lg bg-purple-500/20 text-purple-400 flex items-center justify-center text-sm font-mono">1</span>
+            Materi Inti Bulan 3 (8 Modul Pertemuan Minggu 9–12)
+          </h3>
+          <span class="text-xs text-slate-400">Baca analogi & detail teknis, lalu klik "Tandai Paham"</span>
+        </div>
+
+        <!-- Sub-judul Minggu 9-10 -->
+        <div class="flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-purple-400 border-b border-slate-800 pb-2">
+          <i class="fa-solid fa-code"></i> Sesi Minggu 9–10: Anatomi Web, Cookies, SQL Injection & XSS
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+          
+          <!-- Kartu 1: HTTP Request, Cookies & Session -->
+          <div class="bg-cyber-card border border-slate-800 hover:border-purple-500/40 rounded-2xl p-5 flex flex-col justify-between transition-all">
+            <div>
+              <div class="flex items-start justify-between gap-3 mb-3">
+                <div class="flex items-center gap-3">
+                  <div class="w-10 h-10 rounded-xl bg-cyan-500/15 text-cyan-400 flex items-center justify-center text-lg shrink-0">
+                    <i class="fa-solid fa-cookie-bite"></i>
+                  </div>
+                  <div>
+                    <span class="text-[10px] font-mono text-cyan-400 uppercase">Minggu 9 • Pertemuan 9</span>
+                    <h4 class="font-bold text-white text-base">HTTP Methods, Cookies & Session Token</h4>
+                  </div>
+                </div>
+                <span id="status-w3-http" class="text-xs px-2.5 py-1 rounded-full bg-slate-800 text-slate-400 font-medium shrink-0">Belum dibaca</span>
+              </div>
+              <p class="text-sm text-slate-300 leading-relaxed mb-3">
+                <strong>Analogi Sederhana:</strong> Saat kamu masuk ke wahana taman bermain, petugas memberi <em>gelang tiket</em> di tanganmu agar kamu tidak perlu beli tiket ulang di setiap pintu. Di website, gelang tiket itu bernama <strong>Session Cookie</strong>!
+              </p>
+              <div class="bg-slate-950/80 border border-slate-800/80 rounded-xl p-3 text-xs space-y-1.5 text-slate-300 mb-4 font-mono">
+                <div><span class="text-emerald-400 font-bold">GET vs POST:</span> <code class="text-cyan-300">GET</code> meminta halaman (data tampak di URL), <code class="text-amber-300">POST</code> mengirim data form rahasia (login).</div>
+                <div><span class="text-rose-400 font-bold">Session Hijacking:</span> Jika cookie milikmu dicuri lewat Wi-Fi tidak aman atau XSS, peretas bisa masuk ke akunmu tanpa perlu tahu password!</div>
+              </div>
+            </div>
+            <div class="space-y-2">
+              <button onclick="openDetailModal('w3-http')" class="w-full py-2 px-4 rounded-xl text-xs font-semibold bg-cyan-500/10 hover:bg-cyan-500/20 text-cyan-300 border border-cyan-500/30 transition flex items-center justify-center gap-2">
+                <i class="fa-solid fa-book-open-reader"></i> Baca Penjelasan Lengkap & Analogi
+              </button>
+              <button onclick="toggleMaterial('w3-http')" id="btn-w3-http" class="w-full py-2.5 px-4 rounded-xl text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-slate-200 transition flex items-center justify-center gap-2">
+                <i class="fa-regular fa-circle-check"></i> Tandai Sudah Paham
+              </button>
+            </div>
+          </div>
+
+          <!-- Kartu 2: SQL Injection -->
+          <div class="bg-cyber-card border border-slate-800 hover:border-purple-500/40 rounded-2xl p-5 flex flex-col justify-between transition-all">
+            <div>
+              <div class="flex items-start justify-between gap-3 mb-3">
+                <div class="flex items-center gap-3">
+                  <div class="w-10 h-10 rounded-xl bg-rose-500/15 text-rose-400 flex items-center justify-center text-lg shrink-0">
+                    <i class="fa-solid fa-database"></i>
+                  </div>
+                  <div>
+                    <span class="text-[10px] font-mono text-rose-400 uppercase">Minggu 9 • Pertemuan 9</span>
+                    <h4 class="font-bold text-white text-base">SQL Injection (SQLi) & Cara Mencegahnya</h4>
+                  </div>
+                </div>
+                <span id="status-w3-sqli" class="text-xs px-2.5 py-1 rounded-full bg-slate-800 text-slate-400 font-medium shrink-0">Belum dibaca</span>
+              </div>
+              <p class="text-sm text-slate-300 leading-relaxed mb-3">
+                <strong>Analogi Sederhana:</strong> Bayangkan penjaga gudang data yang terlalu polos menuruti semua tulisan di formulir tamu. Jika tamu menulis perintah tambahan di kolom nama (<code class="text-rose-300">' OR '1'='1</code>), penjaga gudang menganggap syarat masuk selalu benar dan membukakan semua brankas!
+              </p>
+              <div class="bg-slate-950/80 border border-slate-800/80 rounded-xl p-3 text-xs space-y-1.5 text-slate-300 mb-4 font-mono">
+              <div><span class="text-rose-400 font-bold">Celah:</span> Menggabungkan input user langsung ke query SQL tanpa filter.</div>
+              <div><span class="text-emerald-400 font-bold">Solusi Aman:</span> Gunakan <em>Prepared Statements</em> (Parameterized Query) agar tanda kutip <code class="text-cyan-300">'</code> dianggap teks biasa.</div>
+            </div>
+          </div>
+          <div class="space-y-2">
+            <button onclick="openDetailModal('w3-sqli')" class="w-full py-2 px-4 rounded-xl text-xs font-semibold bg-rose-500/10 hover:bg-rose-500/20 text-rose-300 border border-rose-500/30 transition flex items-center justify-center gap-2">
+              <i class="fa-solid fa-book-open-reader"></i> Baca Penjelasan Lengkap & Analogi
+            </button>
+            <button onclick="toggleMaterial('w3-sqli')" id="btn-w3-sqli" class="w-full py-2.5 px-4 rounded-xl text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-slate-200 transition flex items-center justify-center gap-2">
+              <i class="fa-regular fa-circle-check"></i> Tandai Sudah Paham
+            </button>
+          </div>
+        </div>
+
+        <!-- Kartu 3: Cross-Site Scripting (XSS) -->
+        <div class="bg-cyber-card border border-slate-800 hover:border-purple-500/40 rounded-2xl p-5 flex flex-col justify-between transition-all">
+          <div>
+            <div class="flex items-start justify-between gap-3 mb-3">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-amber-500/15 text-amber-400 flex items-center justify-center text-lg shrink-0">
+                  <i class="fa-brands fa-js"></i>
+                </div>
+                <div>
+                  <span class="text-[10px] font-mono text-amber-400 uppercase">Minggu 10 • Pertemuan 10</span>
+                  <h4 class="font-bold text-white text-base">Cross-Site Scripting (XSS)</h4>
+                </div>
+              </div>
+              <span id="status-w3-xss" class="text-xs px-2.5 py-1 rounded-full bg-slate-800 text-slate-400 font-medium shrink-0">Belum dibaca</span>
+            </div>
+            <p class="text-sm text-slate-300 leading-relaxed mb-3">
+              <strong>Analogi Sederhana:</strong> Di mading sekolah, siswa boleh menempel kertas pengumuman. Jika ada siswa nakal menempel pengumuman berisi <em>mantra hipnotis JavaScript</em> (<code class="text-amber-300">&lt;script&gt;...&lt;/script&gt;</code>), setiap browser orang yang membaca mading itu akan otomatis menjalankan perintah si peretas!
+            </p>
+            <div class="bg-slate-950/80 border border-slate-800/80 rounded-xl p-3 text-xs space-y-1 text-slate-300 mb-4 font-mono">
+              <div><span class="text-amber-400 font-bold">Reflected XSS:</span> Kode JS disisipkan lewat link URL dan langsung memantul ke layar.</div>
+              <div><span class="text-rose-400 font-bold">Stored XSS:</span> Kode JS tersimpan permanen di kolom komentar/database.</div>
+              <div><span class="text-emerald-400 font-bold">Solusi Aman:</span> <em>HTML Output Encoding</em> (ubah <code class="text-cyan-300">&lt;</code> menjadi <code class="text-cyan-300">&amp;lt;</code>).</div>
+            </div>
+          </div>
+          <div class="space-y-2">
+            <button onclick="openDetailModal('w3-xss')" class="w-full py-2 px-4 rounded-xl text-xs font-semibold bg-amber-500/10 hover:bg-amber-500/20 text-amber-300 border border-amber-500/30 transition flex items-center justify-center gap-2">
+              <i class="fa-solid fa-book-open-reader"></i> Baca Penjelasan Lengkap & Analogi
+            </button>
+            <button onclick="toggleMaterial('w3-xss')" id="btn-w3-xss" class="w-full py-2.5 px-4 rounded-xl text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-slate-200 transition flex items-center justify-center gap-2">
+              <i class="fa-regular fa-circle-check"></i> Tandai Sudah Paham
+            </button>
+          </div>
+        </div>
+
+        <!-- Kartu 4: IDOR & Broken Access Control -->
+        <div class="bg-cyber-card border border-slate-800 hover:border-purple-500/40 rounded-2xl p-5 flex flex-col justify-between transition-all">
+          <div>
+            <div class="flex items-start justify-between gap-3 mb-3">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-purple-500/15 text-purple-400 flex items-center justify-center text-lg shrink-0">
+                  <i class="fa-solid fa-id-card-clip"></i>
+                </div>
+                <div>
+                  <span class="text-[10px] font-mono text-purple-400 uppercase">Minggu 10 • Pertemuan 10</span>
+                  <h4 class="font-bold text-white text-base">Broken Access Control & Celah IDOR</h4>
+                </div>
+              </div>
+              <span id="status-w3-idor" class="text-xs px-2.5 py-1 rounded-full bg-slate-800 text-slate-400 font-medium shrink-0">Belum dibaca</span>
+            </div>
+            <p class="text-sm text-slate-300 leading-relaxed mb-3">
+              <strong>Analogi Sederhana:</strong> Kamu menginap di hotel dan mendapat kunci kamar nomor <code>101</code>. Celah <strong>IDOR</strong> terjadi kalau kartu kunci kamar <code>101</code> milikmu ternyata bisa dipakai membuka pintu kamar <code>1</code> milik manajer hotel hanya dengan mengubah angka di pintu!
+            </p>
+            <div class="bg-slate-950/80 border border-slate-800/80 rounded-xl p-3 text-xs space-y-1 text-slate-300 mb-4 font-mono">
+              <div><span class="text-purple-400 font-bold">Contoh URL Rentan:</span> <code class="text-slate-200">/rapor?siswa_id=101</code> diubah jadi <code class="text-rose-300">siswa_id=102</code>.</div>
+              <div><span class="text-emerald-400 font-bold">Solusi Aman:</span> Verifikasi di server apakah <code>session.user_id == siswa_id</code>.</div>
+            </div>
+          </div>
+          <div class="space-y-2">
+            <button onclick="openDetailModal('w3-idor')" class="w-full py-2 px-4 rounded-xl text-xs font-semibold bg-purple-500/10 hover:bg-purple-500/20 text-purple-300 border border-purple-500/30 transition flex items-center justify-center gap-2">
+              <i class="fa-solid fa-book-open-reader"></i> Baca Penjelasan Lengkap & Analogi
+            </button>
+            <button onclick="toggleMaterial('w3-idor')" id="btn-w3-idor" class="w-full py-2.5 px-4 rounded-xl text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-slate-200 transition flex items-center justify-center gap-2">
+              <i class="fa-regular fa-circle-check"></i> Tandai Sudah Paham
+            </button>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Sub-judul Minggu 11-12 -->
+      <div class="flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-emerald-400 border-b border-slate-800 pb-2 pt-2">
+        <i class="fa-solid fa-shield-halved"></i> Sesi Minggu 11–12: Path Traversal, Command Injection, Kriptografi & OSINT
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+
+        <!-- Kartu 5: Directory Traversal -->
+        <div class="bg-cyber-card border border-slate-800 hover:border-emerald-500/40 rounded-2xl p-5 flex flex-col justify-between transition-all">
+          <div>
+            <div class="flex items-start justify-between gap-3 mb-3">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-teal-500/15 text-teal-400 flex items-center justify-center text-lg shrink-0">
+                  <i class="fa-solid fa-folder-open"></i>
+                </div>
+                <div>
+                  <span class="text-[10px] font-mono text-teal-400 uppercase">Minggu 11 • Pertemuan 11</span>
+                  <h4 class="font-bold text-white text-base">Directory Traversal (Path Manipulation)</h4>
+                </div>
+              </div>
+              <span id="status-w3-lfi" class="text-xs px-2.5 py-1 rounded-full bg-slate-800 text-slate-400 font-medium shrink-0">Belum dibaca</span>
+            </div>
+            <p class="text-sm text-slate-300 leading-relaxed mb-3">
+              <strong>Analogi Sederhana:</strong> Pengunjung perpustakaan hanya boleh mengambil buku di rak depan. Namun karena petugas tidak mengunci pintu belakang, pengunjung menggunakan jalur rahasia <code class="text-rose-300">../../</code> untuk masuk ke ruang arsip kepala sekolah!
+            </p>
+            <div class="bg-slate-950/80 border border-slate-800/80 rounded-xl p-3 text-xs space-y-1 text-slate-300 mb-4 font-mono">
+              <div><span class="text-rose-400 font-bold">Payload:</span> <code class="text-slate-200">/unduh?file=../../../../etc/passwd</code></div>
+              <div><span class="text-emerald-400 font-bold">Solusi Aman:</span> Gunakan daftar putih (<em>Whitelist</em>) ID dokumen.</div>
+            </div>
+          </div>
+          <div class="space-y-2">
+            <button onclick="openDetailModal('w3-lfi')" class="w-full py-2 px-4 rounded-xl text-xs font-semibold bg-teal-500/10 hover:bg-teal-500/20 text-teal-300 border border-teal-500/30 transition flex items-center justify-center gap-2">
+              <i class="fa-solid fa-book-open-reader"></i> Baca Penjelasan Lengkap & Analogi
+            </button>
+            <button onclick="toggleMaterial('w3-lfi')" id="btn-w3-lfi" class="w-full py-2.5 px-4 rounded-xl text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-slate-200 transition flex items-center justify-center gap-2">
+              <i class="fa-regular fa-circle-check"></i> Tandai Sudah Paham
+            </button>
+          </div>
+        </div>
+
+        <!-- Kartu 6: OS Command Injection -->
+        <div class="bg-cyber-card border border-slate-800 hover:border-emerald-500/40 rounded-2xl p-5 flex flex-col justify-between transition-all">
+          <div>
+            <div class="flex items-start justify-between gap-3 mb-3">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-orange-500/15 text-orange-400 flex items-center justify-center text-lg shrink-0">
+                  <i class="fa-solid fa-terminal"></i>
+                </div>
+                <div>
+                  <span class="text-[10px] font-mono text-orange-400 uppercase">Minggu 11 • Pertemuan 11</span>
+                  <h4 class="font-bold text-white text-base">OS Command Injection</h4>
+                </div>
+              </div>
+              <span id="status-w3-cmdi" class="text-xs px-2.5 py-1 rounded-full bg-slate-800 text-slate-400 font-medium shrink-0">Belum dibaca</span>
+            </div>
+            <p class="text-sm text-slate-300 leading-relaxed mb-3">
+              <strong>Analogi Sederhana:</strong> Operator mesin menerima perintah lewat telepon: <em>"Cek koneksi ke 8.8.8.8"</em>. Penyerang menambahkan kalimat di ujung telepon: <em>"; dan sebutkan semua isi brankas!"</em> karena operator tidak memfilter tanda pemisah perintah (<code class="text-orange-300">;</code> atau <code class="text-orange-300">&amp;&amp;</code>).
+            </p>
+            <div class="bg-slate-950/80 border border-slate-800/80 rounded-xl p-3 text-xs space-y-1 text-slate-300 mb-4 font-mono">
+              <div><span class="text-rose-400 font-bold">Payload:</span> <code class="text-slate-200">127.0.0.1; whoami</code></div>
+              <div><span class="text-emerald-400 font-bold">Solusi Aman:</span> Validasi format IP ketat & hindari <code>shell_exec()</code>.</div>
+            </div>
+          </div>
+          <div class="space-y-2">
+            <button onclick="openDetailModal('w3-cmdi')" class="w-full py-2 px-4 rounded-xl text-xs font-semibold bg-orange-500/10 hover:bg-orange-500/20 text-orange-300 border border-orange-500/30 transition flex items-center justify-center gap-2">
+              <i class="fa-solid fa-book-open-reader"></i> Baca Penjelasan Lengkap & Analogi
+            </button>
+            <button onclick="toggleMaterial('w3-cmdi')" id="btn-w3-cmdi" class="w-full py-2.5 px-4 rounded-xl text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-slate-200 transition flex items-center justify-center gap-2">
+              <i class="fa-regular fa-circle-check"></i> Tandai Sudah Paham
+            </button>
+          </div>
+        </div>
+
+        <!-- Kartu 7: Encoding vs Encryption vs Hashing -->
+        <div class="bg-cyber-card border border-slate-800 hover:border-emerald-500/40 rounded-2xl p-5 flex flex-col justify-between transition-all">
+          <div>
+            <div class="flex items-start justify-between gap-3 mb-3">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center text-lg shrink-0">
+                  <i class="fa-solid fa-key"></i>
+                </div>
+                <div>
+                  <span class="text-[10px] font-mono text-emerald-400 uppercase">Minggu 12 • Pertemuan 12</span>
+                  <h4 class="font-bold text-white text-base">Encoding, Enkripsi & Hashing Password</h4>
+                </div>
+              </div>
+              <span id="status-w3-crypto" class="text-xs px-2.5 py-1 rounded-full bg-slate-800 text-slate-400 font-medium shrink-0">Belum dibaca</span>
+            </div>
+            <p class="text-sm text-slate-300 leading-relaxed mb-3">
+              <strong>Analogi Sederhana:</strong> <strong>Encoding</strong> seperti menerjemahkan ke <em>sandi Morse</em> (siapa pun yang tahu kamusnya bisa membaca). <strong>Enkripsi</strong> seperti <em>kotak gembok berkunci</em>. <strong>Hashing</strong> seperti <em>mesin blender buah</em>—jusnya tidak bisa dikembalikan menjadi buah utuh!
+            </p>
+            <div class="bg-slate-950/80 border border-slate-800/80 rounded-xl p-3 text-xs space-y-1 text-slate-300 mb-4 font-mono">
+              <div><span class="text-cyan-400 font-bold">Encoding:</span> Base64, Hex (tanpa kunci, bukan keamanan).</div>
+              <div><span class="text-emerald-400 font-bold">Hashing Password:</span> Bcrypt / Argon2 + Salt (satu arah).</div>
+            </div>
+          </div>
+          <div class="space-y-2">
+            <button onclick="openDetailModal('w3-crypto')" class="w-full py-2 px-4 rounded-xl text-xs font-semibold bg-emerald-500/10 hover:bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 transition flex items-center justify-center gap-2">
+              <i class="fa-solid fa-book-open-reader"></i> Baca Penjelasan Lengkap & Analogi
+            </button>
+            <button onclick="toggleMaterial('w3-crypto')" id="btn-w3-crypto" class="w-full py-2.5 px-4 rounded-xl text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-slate-200 transition flex items-center justify-center gap-2">
+              <i class="fa-regular fa-circle-check"></i> Tandai Sudah Paham
+            </button>
+          </div>
+        </div>
+
+        <!-- Kartu 8: OSINT & Reconnaissance -->
+        <div class="bg-cyber-card border border-slate-800 hover:border-emerald-500/40 rounded-2xl p-5 flex flex-col justify-between transition-all">
+          <div>
+            <div class="flex items-start justify-between gap-3 mb-3">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-sky-500/15 text-sky-400 flex items-center justify-center text-lg shrink-0">
+                  <i class="fa-solid fa-magnifying-glass-chart"></i>
+                </div>
+                <div>
+                  <span class="text-[10px] font-mono text-sky-400 uppercase">Minggu 12 • Pertemuan 12</span>
+                  <h4 class="font-bold text-white text-base">OSINT & Web Reconnaissance</h4>
+                </div>
+              </div>
+              <span id="status-w3-osint" class="text-xs px-2.5 py-1 rounded-full bg-slate-800 text-slate-400 font-medium shrink-0">Belum dibaca</span>
+            </div>
+            <p class="text-sm text-slate-300 leading-relaxed mb-3">
+              <strong>Analogi Sederhana:</strong> Sebelum memeriksa kekuatan kunci pintu gedung, auditor keamanan melihat dulu <em>peta denah yang terpajang di lobi depan</em>. Di web, informasi publik seperti <code class="text-sky-300">robots.txt</code> dan komentar HTML sering menyimpan petunjuk penting!
+            </p>
+            <div class="bg-slate-950/80 border border-slate-800/80 rounded-xl p-3 text-xs space-y-1 text-slate-300 mb-4 font-mono">
+              <div><span class="text-sky-400 font-bold">View Source:</span> Komentar developer <code class="text-slate-200">&lt;!-- ... --&gt;</code></div>
+              <div><span class="text-amber-400 font-bold">robots.txt:</span> Daftar path tersembunyi dari crawler.</div>
+            </div>
+          </div>
+          <div class="space-y-2">
+            <button onclick="openDetailModal('w3-osint')" class="w-full py-2 px-4 rounded-xl text-xs font-semibold bg-sky-500/10 hover:bg-sky-500/20 text-sky-300 border border-sky-500/30 transition flex items-center justify-center gap-2">
+              <i class="fa-solid fa-book-open-reader"></i> Baca Penjelasan Lengkap & Analogi
+            </button>
+            <button onclick="toggleMaterial('w3-osint')" id="btn-w3-osint" class="w-full py-2.5 px-4 rounded-xl text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-slate-200 transition flex items-center justify-center gap-2">
+              <i class="fa-regular fa-circle-check"></i> Tandai Sudah Paham
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- 3.2 Simulator Interaktif Lab OWASP Top 10 -->
+    <div class="bg-cyber-card border border-slate-800 rounded-2xl p-6 sm:p-7 shadow-xl space-y-5">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div>
+          <span class="text-xs font-mono text-purple-400 uppercase tracking-wider">Laboratorium Simulasi OWASP</span>
+          <h3 class="text-lg sm:text-xl font-bold text-white flex items-center gap-2 mt-0.5">
+            <i class="fa-solid fa-flask-vial text-purple-400"></i>
+            Simulator Serangan & Pertahanan Web (SQLi, XSS, IDOR)
+          </h3>
+        </div>
+        <div class="flex items-center gap-2.5">
+          <button id="btn-toggle-patch" onclick="togglePatchMode()" class="px-3 py-1 rounded-lg text-xs font-mono font-bold bg-rose-500/20 text-rose-300 border border-rose-500/40 transition">
+            <i class="fa-solid fa-lock-open mr-1"></i> RENTAN (Vulnerable)
+          </button>
+          <span id="websec-sim-badge" class="text-xs font-mono px-3 py-1 rounded-full bg-slate-800 text-slate-400">
+            0 / 3 Skenario Diuji
+          </span>
+        </div>
+      </div>
+
+      <p class="text-sm text-slate-300">
+        Uji ketiga celah keamanan web di bawah ini dalam mode <strong>RENTAN</strong> untuk melihat dampaknya, lalu klik tombol status keamanan di kanan atas untuk mengaktifkan <strong>Secure Patch</strong> dan melihat cara server menahannya!
+      </p>
+
+      <!-- Tab Skenario Simulator -->
+      <div class="flex flex-wrap gap-2">
+        <button id="sim-tab-sqli" onclick="switchSimScenario('sqli')" class="px-3.5 py-2 rounded-xl text-xs font-bold bg-purple-500/20 text-purple-300 border border-purple-500/40 transition">
+          1. SQL Injection (Login Bypass)
+        </button>
+        <button id="sim-tab-xss" onclick="switchSimScenario('xss')" class="px-3.5 py-2 rounded-xl text-xs font-bold bg-slate-900 text-slate-400 border border-slate-800 hover:text-slate-200 transition">
+          2. Reflected XSS (Pencarian)
+        </button>
+        <button id="sim-tab-idor" onclick="switchSimScenario('idor')" class="px-3.5 py-2 rounded-xl text-xs font-bold bg-slate-900 text-slate-400 border border-slate-800 hover:text-slate-200 transition">
+          3. Celah IDOR (Ubah ID URL)
+        </button>
+      </div>
+
+      <!-- AREA SKENARIO 1: SQL INJECTION -->
+      <div id="sim-panel-sqli" class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+          <div class="bg-slate-950 border border-slate-800 rounded-xl p-5 space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-mono text-cyan-400">https://portal-ujian.smansapa.local/login</span>
+              <span class="text-[11px] px-2 py-0.5 rounded bg-slate-800 text-slate-300">Target: Login Admin</span>
+            </div>
+            <div>
+              <label class="block text-xs text-slate-400 mb-1">Username (Coba sisipkan payload SQLi):</label>
+              <input type="text" id="sqli-user" value="admin" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs font-mono text-white focus:outline-none focus:border-purple-400">
+            </div>
+            <div>
+              <label class="block text-xs text-slate-400 mb-1">Password:</label>
+              <input type="text" id="sqli-pass" value="salah123" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs font-mono text-white focus:outline-none focus:border-purple-400">
+            </div>
+            <div class="flex flex-wrap gap-2 pt-1">
+              <button onclick="fillSqliPayload()" class="px-3 py-1.5 rounded-lg text-xs font-mono bg-amber-500/15 hover:bg-amber-500/25 text-amber-300 border border-amber-500/30 transition">
+                Isi Payload: <code class="font-bold">admin' OR '1'='1</code>
+              </button>
+              <button onclick="runSqliSim()" class="px-4 py-1.5 rounded-lg text-xs font-bold bg-purple-500 hover:bg-purple-400 text-slate-950 transition ml-auto">
+                <i class="fa-solid fa-right-to-bracket mr-1"></i> Eksekusi Login
+              </button>
+            </div>
+          </div>
+
+          <div class="bg-slate-950 border border-slate-800 rounded-xl p-5 font-mono text-xs flex flex-col justify-between space-y-3">
+            <div>
+              <div class="text-slate-400 mb-1.5 font-sans font-bold text-xs">Query SQL yang Dijalankan di Server:</div>
+              <pre id="sqli-query-preview" class="bg-slate-900 p-3 rounded-lg border border-slate-800 text-cyan-300 overflow-x-auto whitespace-pre-wrap">SELECT * FROM users WHERE username = 'admin' AND password = 'salah123';</pre>
+            </div>
+            <div id="sqli-result-box" class="p-3 rounded-lg bg-slate-900/70 border border-slate-800 text-slate-400">
+              Klik "Eksekusi Login" untuk melihat respon database...
+            </div>
+          </div>
+        </div>
+
+        <!-- AREA SKENARIO 2: REFLECTED XSS -->
+        <div id="sim-panel-xss" class="hidden grid-cols-1 lg:grid-cols-2 gap-6">
+          <div class="bg-slate-950 border border-slate-800 rounded-xl p-5 space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-mono text-cyan-400">https://perpustakaan.smansapa.local/cari</span>
+              <span class="text-[11px] px-2 py-0.5 rounded bg-slate-800 text-slate-300">Target: Kotak Pencarian</span>
+            </div>
+            <div>
+              <label class="block text-xs text-slate-400 mb-1">Kata Kunci Pencarian Buku:</label>
+              <input type="text" id="xss-input" value="Jaringan Komputer" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs font-mono text-white focus:outline-none focus:border-amber-400">
+            </div>
+            <div class="flex flex-wrap gap-2 pt-1">
+              <button onclick="fillXssPayload()" class="px-3 py-1.5 rounded-lg text-xs font-mono bg-amber-500/15 hover:bg-amber-500/25 text-amber-300 border border-amber-500/30 transition">
+                Isi Payload: <code>&lt;script&gt;alert('XSS')&lt;/script&gt;</code>
+              </button>
+              <button onclick="runXssSim()" class="px-4 py-1.5 rounded-lg text-xs font-bold bg-amber-500 hover:bg-amber-400 text-slate-950 transition ml-auto">
+                <i class="fa-solid fa-magnifying-glass mr-1"></i> Cari Buku
+              </button>
+            </div>
+          </div>
+
+          <div class="bg-slate-950 border border-slate-800 rounded-xl p-5 font-mono text-xs flex flex-col justify-between space-y-3">
+            <div>
+              <div class="text-slate-400 mb-1.5 font-sans font-bold text-xs">Kode HTML yang Dirender Browser:</div>
+              <pre id="xss-html-preview" class="bg-slate-900 p-3 rounded-lg border border-slate-800 text-amber-300 overflow-x-auto whitespace-pre-wrap">&lt;p&gt;Hasil pencarian untuk: Jaringan Komputer&lt;/p&gt;</pre>
+            </div>
+            <div id="xss-result-box" class="p-3 rounded-lg bg-slate-900/70 border border-slate-800 text-slate-400">
+              Klik "Cari Buku" untuk mengamati bagaimana browser memproses tag HTML/Script...
+            </div>
+          </div>
+        </div>
+
+        <!-- AREA SKENARIO 3: IDOR -->
+        <div id="sim-panel-idor" class="hidden grid-cols-1 lg:grid-cols-2 gap-6">
+          <div class="bg-slate-950 border border-slate-800 rounded-xl p-5 space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-mono text-emerald-400">Login Sebagai: Siswa_101 (ID: 101)</span>
+              <span class="text-[11px] px-2 py-0.5 rounded bg-slate-800 text-slate-300">Target: Parameter URL</span>
+            </div>
+            <div>
+              <label class="block text-xs text-slate-400 mb-1">Parameter URL Profil Nilai (<code class="text-purple-300">siswa_id</code>):</label>
+              <div class="flex items-center bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs font-mono">
+                <span class="text-slate-500 select-none">https://siakad.smansapa.local/nilai?siswa_id=</span>
+                <input type="text" id="idor-id-input" value="101" class="bg-transparent text-white font-bold w-20 focus:outline-none ml-1">
+              </div>
+            </div>
+            <div class="flex flex-wrap gap-2 pt-1">
+              <button onclick="fillIdorPayload()" class="px-3 py-1.5 rounded-lg text-xs font-mono bg-purple-500/15 hover:bg-purple-500/25 text-purple-300 border border-purple-500/30 transition">
+                Ubah ID ke Akun Admin (<code class="font-bold">1</code>)
+              </button>
+              <button onclick="runIdorSim()" class="px-4 py-1.5 rounded-lg text-xs font-bold bg-cyan-500 hover:bg-cyan-400 text-slate-950 transition ml-auto">
+                <i class="fa-solid fa-globe mr-1"></i> Muat Halaman
+              </button>
+            </div>
+          </div>
+
+          <div class="bg-slate-950 border border-slate-800 rounded-xl p-5 font-mono text-xs flex flex-col justify-between space-y-3">
+            <div>
+              <div class="text-slate-400 mb-1.5 font-sans font-bold text-xs">Pengecekan Otorisasi Server:</div>
+              <pre id="idor-code-preview" class="bg-slate-900 p-3 rounded-lg border border-slate-800 text-cyan-300 overflow-x-auto whitespace-pre-wrap">// Server langsung mengambil data berdasarkan parameter URL tanpa cek pemilik sesi!
+SELECT nama, nilai_rata FROM rapor WHERE id = 101;</pre>
+            </div>
+            <div id="idor-result-box" class="p-3 rounded-lg bg-slate-900/70 border border-slate-800 text-slate-400">
+              Klik "Muat Halaman" untuk melihat data yang dikembalikan server...
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- 3.3 Ujian Evaluasi Bulan 3 (6 Soal) -->
+      <div class="bg-cyber-card border border-slate-800 rounded-2xl p-6 sm:p-7">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+          <div>
+            <span class="text-xs font-mono text-purple-400 uppercase tracking-wider">Evaluasi Bulan 3 (Minggu 9–12)</span>
+            <h3 class="text-lg sm:text-xl font-bold text-white flex items-center gap-2 mt-0.5">
+              <i class="fa-solid fa-circle-question text-purple-400"></i>
+              Ujian Pemahaman Web Security & OWASP (6 Soal)
+            </h3>
+          </div>
+          <span id="quiz3-score-badge" class="self-start sm:self-center text-xs font-mono px-3 py-1 rounded-full bg-slate-800 text-slate-300">
+            Skor Kuis: 0 / 6 Benar
+          </span>
+        </div>
+
+        <div id="quiz3-container" class="space-y-6">
+          <!-- Soal dirender oleh JavaScript -->
+        </div>
+      </div>
+
+      <!-- Tombol Lanjut ke Bulan 4 -->
+      <div class="flex justify-end">
+        <button onclick="switchTab('ctf')" class="px-6 py-3 rounded-xl bg-gradient-to-r from-purple-500 to-cyan-500 hover:from-purple-400 hover:to-cyan-400 text-slate-950 font-bold text-sm shadow-lg shadow-purple-500/20 transition flex items-center gap-2">
+          <span>Lanjut ke Bulan 4 (Minggu 13–16): Kriptografi & 10 Lab CTF</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+
+    </section>
+
+
+    <!-- ================================================================ -->
+    <!-- BULAN 4 (MINGGU 13–16): KRIPTOGRAFI & 10 LAB PRAKTIK CTF         -->
+    <!-- ================================================================ -->
+    <section id="section-ctf" class="tab-content hidden space-y-6">
+
+      <!-- Banner Pengantar Bulan 4 -->
+      <div class="bg-gradient-to-r from-slate-900 via-slate-900 to-emerald-950/30 border border-slate-800 rounded-2xl p-6">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+          <div class="max-w-3xl">
+            <div class="flex flex-wrap items-center gap-2 mb-2.5">
+              <span class="inline-flex items-center gap-2 text-xs font-mono text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-3 py-1 rounded-full">
+                <i class="fa-solid fa-flag-checkered"></i> BULAN 4 • PERTEMUAN MINGGU 13 – 16
+              </span>
+              <span class="inline-flex items-center gap-1.5 text-xs font-mono text-amber-300 bg-amber-500/10 border border-amber-500/20 px-3 py-1 rounded-full">
+                PERSIAPAN KOMPETISI CAPTURE THE FLAG (CTF)
+              </span>
+            </div>
+            <h2 class="text-2xl font-bold text-white mb-2">Kriptografi Dasar, Web Forensik & 10 Tantangan CTF Smansapa</h2>
+            <p class="text-slate-300 text-sm leading-relaxed">
+              Dalam kompetisi <strong>Capture The Flag (CTF)</strong> seperti <em>PicoCTF</em> atau <em>Cyber Jawara</em>, peserta bertugas memecahkan teka-teki keamanan siber untuk menemukan string rahasia berformat <code class="text-amber-300 font-bold">SMANSAPA{...}</code>. Gunakan CyberChef Mini di bawah ini dan taklukkan ke-10 tantangannya!
+            </p>
+          </div>
+          <div class="bg-slate-950/90 border border-slate-800 rounded-xl p-3.5 text-xs font-mono text-slate-300 shrink-0">
+            <div class="text-amber-400 font-bold mb-1">Aturan Format Flag CTF:</div>
+            <ul class="space-y-1 text-slate-400">
+              <li>• Semua jawaban akhir berbentuk <code class="text-emerald-300">SMANSAPA{...}</code></li>
+              <li>• Huruf besar/kecil harus persis sesuai temuan</li>
+              <li>• Gunakan alat Dekoder di sebelah kiri untuk membantu</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- AREA UTAMA: CYBERCHEF MINI DEKODER (KIRI) & 10 TANTANGAN CTF BERTINGKAT (KANAN) -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        
+        <!-- KOLOM KIRI (5 Kolom): MINI CYBERCHEF (DEKODER KRIPTOGRAFI & ENCODING) -->
+        <div class="lg:col-span-5 bg-cyber-card border border-slate-800 rounded-2xl p-5 shadow-xl space-y-4 lg:sticky lg:top-24">
+          <div class="flex items-center justify-between border-b border-slate-800 pb-3">
+            <div>
+              <span class="text-[11px] font-mono text-cyan-400 uppercase tracking-wider">Alat Bantu Kriptografi</span>
+              <h3 class="text-base font-bold text-white flex items-center gap-2">
+                <i class="fa-solid fa-wand-magic-sparkles text-cyan-400"></i>
+                Smansapa Mini-CyberChef
+              </h3>
+            </div>
+            <button onclick="clearCipherTool()" class="text-xs text-slate-400 hover:text-white px-2.5 py-1 rounded bg-slate-800">Bersihkan</button>
+          </div>
+
+          <!-- Pilih Operasi -->
+          <div>
+            <label class="block text-xs text-slate-400 mb-1.5">Pilih Metode Operasi:</label>
+            <select id="cipher-mode" onchange="runCipherTool()" class="w-full bg-slate-950 border border-slate-700 rounded-xl px-3 py-2 text-xs font-mono text-emerald-300 focus:outline-none focus:border-cyan-400">
+              <option value="b64_dec">Base64 Decode (Teks Tersandi &rarr; Teks Asli)</option>
+              <option value="b64_enc">Base64 Encode (Teks Asli &rarr; Base64)</option>
+              <option value="caesar_dec">Caesar Cipher / ROT-N Decode (Geser Mundur)</option>
+              <option value="hex_dec">Hexadecimal Decode (Angka Hex &rarr; Teks ASCII)</option>
+              <option value="reverse">Reverse Text (Balik Urutan Karakter)</option>
+            </select>
+          </div>
+
+          <!-- Pengaturan Shift Khusus Caesar Cipher -->
+          <div id="caesar-shift-box" class="hidden bg-slate-950/80 border border-slate-800 rounded-xl p-3">
+            <div class="flex items-center justify-between text-xs mb-1">
+              <span class="text-slate-300">Jumlah Pergeseran Huruf (Shift):</span>
+              <span id="caesar-shift-val" class="font-mono font-bold text-amber-400">3</span>
+            </div>
+            <input type="range" id="caesar-shift-input" min="1" max="25" value="3" oninput="updateCaesarShift()" class="w-full accent-amber-400">
+          </div>
+
+          <!-- Input Teks -->
+          <div>
+            <label class="block text-xs text-slate-400 mb-1">Input Teks / Kode Sandi:</label>
+            <textarea id="cipher-input" rows="3" oninput="runCipherTool()" placeholder="Tempelkan kode sandi dari tantangan CTF di sini..." class="w-full bg-slate-950 border border-slate-700 rounded-xl p-3 text-xs font-mono text-white focus:outline-none focus:border-cyan-400"></textarea>
+          </div>
+
+          <!-- Output Hasil -->
+          <div>
+            <div class="flex items-center justify-between text-xs text-slate-400 mb-1">
+              <span>Output Hasil Dekode:</span>
+              <button onclick="copyCipherOutput()" class="text-cyan-400 hover:text-cyan-300 font-mono">
+                <i class="fa-regular fa-copy mr-1"></i> Salin Hasil
+              </button>
+            </div>
+            <textarea id="cipher-output" rows="3" readonly placeholder="Hasil terjemahan akan muncul otomatis di sini..." class="w-full bg-[#070B14] border border-emerald-500/30 rounded-xl p-3 text-xs font-mono text-emerald-300 focus:outline-none"></textarea>
+          </div>
+
+          <!-- Panduan Singkat Mengenali Pola Sandi -->
+          <div class="bg-slate-950/90 border border-slate-800 rounded-xl p-3 text-[11px] space-y-1 text-slate-400">
+            <div class="font-bold text-slate-200 mb-1"><i class="fa-solid fa-lightbulb text-amber-400 mr-1"></i> Cara Mengenali Jenis Kode di CTF:</div>
+            <div>• <strong class="text-cyan-300">Base64:</strong> Gabungan huruf besar/kecil & angka, sering diakhiri tanda <code class="text-amber-300">=</code> atau <code class="text-amber-300">==</code>.</div>
+            <div>• <strong class="text-amber-300">Caesar Cipher:</strong> Struktur tanda kurung masih terlihat (misal <code class="text-slate-200">VPDQVDSD{...}</code>).</div>
+            <div>• <strong class="text-purple-300">Hexadecimal:</strong> Hanya terdiri dari angka <code class="text-slate-200">0-9</code> dan huruf <code class="text-slate-200">a-f</code> berpasangan (misal <code class="text-slate-200">53 4d 41...</code>).</div>
+          </div>
+        </div>
+
+        <!-- KOLOM KANAN (7 Kolom): 10 TANTANGAN LAB CTF (MINGGU 13–16) -->
+        <div class="lg:col-span-7 bg-cyber-card border border-slate-800 rounded-2xl p-5 shadow-xl">
+          <div class="flex items-center justify-between mb-3">
+            <div>
+              <span class="text-xs font-mono text-emerald-400 uppercase tracking-wider">Arena Praktik Minggu 13–16</span>
+              <h3 class="text-lg font-bold text-white flex items-center gap-2">
+                <i class="fa-solid fa-trophy text-amber-400"></i>
+                10 Tantangan Capture The Flag (Smansapa CTF)
+              </h3>
+            </div>
+            <span id="ctf-counter-badge" class="text-xs font-mono px-2.5 py-1 rounded-full bg-emerald-500/10 text-emerald-300 border border-emerald-500/20">
+              0 / 10 Flag Ditemukan
+            </span>
+          </div>
+
+          <!-- Filter Kategori CTF -->
+          <div class="flex gap-1.5 mb-4 overflow-x-auto pb-1 text-[11px] font-mono">
+            <button onclick="filterCtf('all')" id="cfilter-all" class="px-2.5 py-1 rounded-lg bg-purple-500/20 text-purple-300 border border-purple-500/40 shrink-0">Semua (10)</button>
+            <button onclick="filterCtf('crypto')" id="cfilter-crypto" class="px-2.5 py-1 rounded-lg bg-slate-900 text-slate-400 border border-slate-800 hover:text-slate-200 shrink-0">Minggu 13: Kriptografi</button>
+            <button onclick="filterCtf('web')" id="cfilter-web" class="px-2.5 py-1 rounded-lg bg-slate-900 text-slate-400 border border-slate-800 hover:text-slate-200 shrink-0">Minggu 14–15: Web & OSINT</button>
+            <button onclick="filterCtf('boss')" id="cfilter-boss" class="px-2.5 py-1 rounded-lg bg-slate-900 text-slate-400 border border-slate-800 hover:text-slate-200 shrink-0">Minggu 16: Final Boss</button>
+          </div>
+
+          <!-- Daftar 10 Tantangan CTF -->
+          <div id="ctf-list" class="space-y-4">
+            <!-- Dirender oleh JavaScript -->
+          </div>
+
+          <!-- Kotak Selamat Jika Semua Flag CTF Terkumpul -->
+          <div id="all-ctf-banner" class="hidden mt-5 p-4 rounded-xl bg-gradient-to-r from-purple-500/20 via-emerald-500/20 to-amber-500/20 border border-emerald-500/40 text-center">
+            <div class="text-2xl mb-1">🎖️</div>
+            <h4 class="font-bold text-emerald-300 text-sm">Luar Biasa! Seluruh 10 Flag CTF Bulan 3–4 Berhasil Ditemukan!</h4>
+            <p class="text-xs text-slate-300 mt-1 mb-3">Kamu siap mewakili CyberSecurity Smansapa (SMAN 1 Pacet) di kompetisi CTF pelajar tingkat nasional!</p>
+            <button onclick="openCertModal()" class="px-4 py-2 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold text-xs transition shadow-lg">
+              <i class="fa-solid fa-award mr-1"></i> Klaim Sertifikat Kelulusan Bulan 3–4
+            </button>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="border-t border-slate-800/80 bg-slate-950/60 py-5 mt-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
+      <div class="flex items-center gap-2.5">
+        <span class="w-2 h-2 rounded-full bg-purple-500"></span>
+        <p><strong class="text-slate-300">Smansapa CyberLab</strong> — Kurikulum Bulan 3–4 (SMAN 1 Pacet Kab. Mojokerto)</p>
+      </div>
+      <p>Semboyan: <span class="text-amber-400/90 font-semibold italic">"Widya Dharma Kriya"</span> • Etika White-Hat <i class="fa-solid fa-shield-halved text-emerald-500 ml-1"></i></p>
+    </div>
+  </footer>
+
+  <!-- ==================== TOAST NOTIFICATION ==================== -->
+  <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+  <!-- ==================== CUSTOM MODAL KONFIRMASI RESET ==================== -->
+  <div id="reset-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/80 backdrop-blur-sm p-4">
+    <div class="bg-slate-900 border border-slate-700 rounded-2xl max-w-md w-full p-6 shadow-2xl">
+      <div class="flex items-center gap-3 text-rose-400 mb-3">
+        <div class="w-10 h-10 rounded-full bg-rose-500/15 flex items-center justify-center text-lg">
+          <i class="fa-solid fa-triangle-exclamation"></i>
+        </div>
+        <h3 class="text-lg font-bold text-white">Reset Progres Bulan 3–4?</h3>
+      </div>
+      <p class="text-sm text-slate-300 leading-relaxed mb-5">
+        Tindakan ini akan mengatur ulang status pemahaman materi Web Security, skor ujian OWASP, simulator, dan seluruh 10 Flag CTF ke kondisi awal.
+      </p>
+      <div class="flex justify-end gap-3">
+        <button onclick="closeResetModal()" class="px-4 py-2 rounded-xl text-sm font-semibold bg-slate-800 hover:bg-slate-700 text-slate-200 transition">
+          Batal
+        </button>
+        <button onclick="confirmResetAll()" class="px-4 py-2 rounded-xl text-sm font-semibold bg-rose-600 hover:bg-rose-500 text-white transition">
+          Ya, Reset Sekarang
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL PENJELASAN DETAIL MATERI ==================== -->
+  <div id="detail-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/85 backdrop-blur-sm p-4 overflow-y-auto">
+    <div class="bg-slate-900 border border-purple-500/40 rounded-2xl max-w-2xl w-full p-6 sm:p-7 shadow-2xl relative my-auto">
+      <button onclick="closeDetailModal()" class="absolute top-4 right-4 w-8 h-8 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 flex items-center justify-center">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="mb-4 pr-8">
+        <span id="detail-week-badge" class="text-xs font-mono text-purple-400 uppercase tracking-wider">Minggu 9 • Modul Web Security</span>
+        <h3 id="detail-title" class="text-xl sm:text-2xl font-bold text-white mt-1">Judul Materi</h3>
+      </div>
+
+      <div id="detail-body" class="space-y-4 text-sm text-slate-300 leading-relaxed max-h-[65vh] overflow-y-auto pr-1">
+        <!-- Konten detail dirender oleh JavaScript -->
+      </div>
+
+      <div class="mt-6 pt-4 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-3">
+        <span class="text-xs text-slate-400">Sudah paham konsep ini? Tandai selesai agar progres tercatat.</span>
+        <div class="flex gap-2.5 w-full sm:w-auto justify-end">
+          <button onclick="closeDetailModal()" class="px-4 py-2 rounded-xl text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-slate-200 transition">
+            Tutup
+          </button>
+          <button id="detail-mark-btn" onclick="markDetailDone()" class="px-4 py-2 rounded-xl text-xs font-bold bg-emerald-500 hover:bg-emerald-400 text-slate-950 transition flex items-center gap-1.5">
+            <i class="fa-solid fa-check"></i> Tandai Paham & Tutup
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL SERTIFIKAT KELULUSAN DIGITAL ==================== -->
+  <div id="cert-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/85 backdrop-blur-sm p-4 overflow-y-auto">
+    <div class="bg-slate-900 border border-amber-500/40 rounded-2xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl relative">
+      <button onclick="closeCertModal()" class="absolute top-4 right-4 w-8 h-8 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 flex items-center justify-center">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="text-center mb-5">
+        <span class="text-xs font-mono text-amber-400 uppercase tracking-widest">Sertifikat Digital Ekstrakurikuler</span>
+        <h3 class="text-xl font-bold text-white mt-1">Sertifikat Penyelesaian Bulan 3–4</h3>
+      </div>
+
+      <div class="flex flex-col sm:flex-row gap-2 mb-5">
+        <input type="text" id="cert-student-name" oninput="updateCertName()" placeholder="Ketik Nama Lengkap & Kelas (misal: Ahmad Fauzan — XI-3)" class="flex-1 bg-slate-950 border border-slate-700 focus:border-amber-400 rounded-xl px-3.5 py-2 text-sm text-white focus:outline-none">
+        <button onclick="window.print()" class="px-4 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs flex items-center justify-center gap-2 shrink-0">
+          <i class="fa-solid fa-print"></i> Cetak / Simpan PDF
+        </button>
+      </div>
+
+      <div id="certificate-card" class="bg-gradient-to-br from-slate-950 via-[#0F172A] to-slate-900 border-2 border-amber-500/50 rounded-2xl p-6 sm:p-8 text-center relative overflow-hidden">
+        <div class="flex items-center justify-center gap-3 mb-3">
+          <div class="w-12 h-12 rounded-xl bg-slate-900 border border-amber-500/40 p-1 flex items-center justify-center">
+            <svg viewBox="0 0 220 230" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+              <polygon points="110,8 206,74 176,192 44,192 14,74" fill="#7A1C32" stroke="#1E1B18" stroke-width="2.5"/>
+              <circle cx="110" cy="112" r="82" fill="#FEF3C7" stroke="#1E1B18" stroke-width="2"/>
+              <circle cx="110" cy="112" r="61" fill="#EA580C" stroke="#1E1B18" stroke-width="1.5"/>
+              <polygon points="110,59 114,70 126,70 116,77 120,88 110,81 100,88 104,77 94,70 106,70" fill="#FACC15"/>
+              <g fill="#DC2626" stroke="#FFFFFF" stroke-width="1.1">
+                <rect x="85" y="92" width="11" height="8"/><rect x="80" y="106" width="16" height="6"/><rect x="74" y="118" width="22" height="6"/><rect x="65" y="136" width="31" height="6"/><rect x="52" y="156" width="44" height="7"/>
+                <rect x="124" y="92" width="11" height="8"/><rect x="124" y="106" width="16" height="6"/><rect x="124" y="118" width="22" height="6"/><rect x="124" y="136" width="31" height="6"/><rect x="124" y="156" width="44" height="7"/>
+              </g>
+              <path d="M 42,191 Q 110,198 178,191 L 178,213 Q 110,220 42,213 Z" fill="#FACC15" stroke="#1E1B18" stroke-width="1.6"/>
+            </svg>
+          </div>
+          <div class="text-left">
+            <div class="text-xs font-extrabold text-amber-400 tracking-wider">SMAN 1 PACET KAB. MOJOKERTO</div>
+            <div class="text-sm font-bold text-white">SMANSAPA CYBERSECURITY CLUB</div>
+          </div>
+        </div>
+
+        <p class="text-xs text-slate-400 uppercase tracking-widest mt-4">Diberikan Kepada:</p>
+        <h4 id="cert-display-name" class="text-xl sm:text-2xl font-extrabold text-purple-400 my-2 border-b border-slate-700 pb-2 inline-block px-6">
+          Kader CyberSecurity Smansapa
+        </h4>
+        <p class="text-xs sm:text-sm text-slate-300 max-w-lg mx-auto leading-relaxed mt-2">
+          Telah mengikuti dan menyelesaikan kurikulum lanjutan <strong>Bulan 3–4 (Minggu 9–16): Keamanan Aplikasi Web (OWASP Top 10), Kriptografi Dasar, dan Kompetisi Capture The Flag (CTF)</strong>.
+        </p>
+
+        <div class="mt-5 flex flex-wrap items-center justify-center gap-3 text-xs font-mono">
+          <span id="cert-progress-pill" class="px-3 py-1 rounded-full bg-purple-500/15 text-purple-300 border border-purple-500/30">
+            Progres: 0% (0/20 Modul)
+          </span>
+          <span class="px-3 py-1 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/30">
+            Widya Dharma Kriya
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== JAVASCRIPT LOGIC ==================== -->
+  <script>
+    /**
+     * 1. STATE MANAGEMENT & LOCAL STORAGE (BULAN 3–4)
+     */
+    const STORAGE_KEY_34 = 'smansapa_cyberlab_month3_4_v1';
+
+    const defaultState34 = {
+      activeTab: 'websec',
+      studentName: '',
+      materials: {
+        'w3-http': false,
+        'w3-sqli': false,
+        'w3-xss': false,
+        'w3-idor': false,
+        'w3-lfi': false,
+        'w3-cmdi': false,
+        'w3-crypto': false,
+        'w3-osint': false
+      },
+      simTested: {
+        sqli: false,
+        xss: false,
+        idor: false
+      },
+      quizAnswers: {},
+      ctfSolved: {
+        1: false,
+        2: false,
+        3: false,
+        4: false,
+        5: false,
+        6: false,
+        7: false,
+        8: false,
+        9: false,
+        10: false
+      }
+    };
+
+    let appState = loadState34();
+    let patchModeEnabled = false;
+    let currentCtfFilter = 'all';
+
+    function loadState34() {
+      try {
+        const saved = localStorage.getItem(STORAGE_KEY_34);
+        if (saved) {
+          const parsed = JSON.parse(saved);
+          return {
+            ...defaultState34,
+            ...parsed,
+            materials: { ...defaultState34.materials, ...(parsed.materials || {}) },
+            simTested: { ...defaultState34.simTested, ...(parsed.simTested || {}) },
+            ctfSolved: { ...defaultState34.ctfSolved, ...(parsed.ctfSolved || {}) }
+          };
+        }
+      } catch (e) {
+        console.warn('Gagal memuat state:', e);
+      }
+      return JSON.parse(JSON.stringify(defaultState34));
+    }
+
+    function saveState34() {
+      try {
+        localStorage.setItem(STORAGE_KEY_34, JSON.stringify(appState));
+      } catch (e) {
+        console.warn('Gagal menyimpan state:', e);
+      }
+      updateProgressUI34();
+    }
+
+    /**
+     * 2. TOAST & MODAL UTILITIES
+     */
+    function showToast(title, message, type = 'success') {
+      const container = document.getElementById('toast-container');
+      const toast = document.createElement('div');
+      
+      const colors = type === 'success' 
+        ? 'bg-slate-900 border-emerald-500/60 text-emerald-300' 
+        : 'bg-slate-900 border-purple-500/60 text-purple-300';
+      const icon = type === 'success' ? 'fa-circle-check text-emerald-400' : 'fa-circle-info text-purple-400';
+
+      toast.className = `pointer-events-auto max-w-sm w-full border ${colors} rounded-xl p-3.5 shadow-2xl flex items-start gap-3 transition-all duration-300 transform translate-y-2 opacity-0`;
+      toast.innerHTML = `
+        <i class="fa-solid ${icon} text-lg mt-0.5"></i>
+        <div class="text-xs">
+          <div class="font-bold text-white text-sm">${title}</div>
+          <div class="text-slate-300 mt-0.5">${message}</div>
+        </div>
+      `;
+
+      container.appendChild(toast);
+      requestAnimationFrame(() => {
+        toast.classList.remove('translate-y-2', 'opacity-0');
+      });
+
+      setTimeout(() => {
+        toast.classList.add('opacity-0', 'translate-y-2');
+        setTimeout(() => toast.remove(), 300);
+      }, 3600);
+    }
+
+    function openResetModal() {
+      const modal = document.getElementById('reset-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeResetModal() {
+      const modal = document.getElementById('reset-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function openCertModal() {
+      const modal = document.getElementById('cert-modal');
+      const nameInput = document.getElementById('cert-student-name');
+      if (appState.studentName) nameInput.value = appState.studentName;
+      updateCertName();
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeCertModal() {
+      const modal = document.getElementById('cert-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function updateCertName() {
+      const val = document.getElementById('cert-student-name').value.trim();
+      appState.studentName = val;
+      document.getElementById('cert-display-name').textContent = val || 'Kader CyberSecurity Smansapa';
+      try { localStorage.setItem(STORAGE_KEY_34, JSON.stringify(appState)); } catch (e) {}
+    }
+
+    function confirmResetAll() {
+      appState = JSON.parse(JSON.stringify(defaultState34));
+      saveState34();
+      renderMaterialCards();
+      renderQuiz3();
+      renderCtfChallenges();
+      closeResetModal();
+      showToast('Progres Direset', 'Seluruh materi Bulan 3–4, ujian, dan lab CTF kembali ke awal.', 'info');
+    }
+
+    /**
+     * 3. NAVIGASI TAB & GLOBAL PROGRESS TRACKER (TOTAL 20 ITEM)
+     */
+    function switchTab(tabName) {
+      appState.activeTab = tabName;
+      saveState34();
+
+      const secWeb = document.getElementById('section-websec');
+      const secCtf = document.getElementById('section-ctf');
+      const btnWeb = document.getElementById('tab-btn-websec');
+      const btnCtf = document.getElementById('tab-btn-ctf');
+
+      if (tabName === 'websec') {
+        secWeb.classList.remove('hidden');
+        secCtf.classList.add('hidden');
+
+        btnWeb.className = 'tab-btn flex items-center gap-2.5 px-4 py-2.5 rounded-xl text-sm font-semibold transition-all whitespace-nowrap bg-purple-500/15 text-purple-300 border border-purple-500/40 shadow-sm';
+        btnCtf.className = 'tab-btn flex items-center gap-2.5 px-4 py-2.5 rounded-xl text-sm font-semibold transition-all whitespace-nowrap bg-slate-900/60 text-slate-400 border border-slate-800 hover:text-slate-200 hover:border-slate-700';
+      } else {
+        secWeb.classList.add('hidden');
+        secCtf.classList.remove('hidden');
+
+        btnCtf.className = 'tab-btn flex items-center gap-2.5 px-4 py-2.5 rounded-xl text-sm font-semibold transition-all whitespace-nowrap bg-emerald-500/15 text-emerald-300 border border-emerald-500/40 shadow-sm';
+        btnWeb.className = 'tab-btn flex items-center gap-2.5 px-4 py-2.5 rounded-xl text-sm font-semibold transition-all whitespace-nowrap bg-slate-900/60 text-slate-400 border border-slate-800 hover:text-slate-200 hover:border-slate-700';
+      }
+    }
+
+    function updateProgressUI34() {
+      const matDone = Object.values(appState.materials).filter(Boolean).length; // max 8
+      const simCount = Object.values(appState.simTested).filter(Boolean).length; // max 3
+      const simDone = simCount === 3 ? 1 : 0;
+      const correctQuizCount = quiz3Questions.filter((q, idx) => appState.quizAnswers[idx] === q.correct).length;
+      const quizDone = correctQuizCount === quiz3Questions.length ? 1 : 0;
+
+      const mod3Done = matDone + simDone + quizDone;
+      const mod3Total = 10;
+
+      const mod4Done = Object.values(appState.ctfSolved).filter(Boolean).length;
+      const mod4Total = 10;
+
+      const totalDone = mod3Done + mod4Done;
+      const totalItems = mod3Total + mod4Total; // 20
+      const percent = Math.round((totalDone / totalItems) * 100);
+
+      document.getElementById('global-progress-text').textContent = `${percent}% (${totalDone}/${totalItems})`;
+      document.getElementById('global-progress-bar').style.width = `${percent}%`;
+      document.getElementById('cert-progress-pill').textContent = `Progres: ${percent}% (${totalDone}/${totalItems} Modul)`;
+
+      document.getElementById('badge-mod3').textContent = `${mod3Done}/${mod3Total}`;
+      document.getElementById('badge-mod4').textContent = `${mod4Done}/${mod4Total}`;
+      document.getElementById('ctf-counter-badge').textContent = `${mod4Done} / ${mod4Total} Flag Ditemukan`;
+      document.getElementById('quiz3-score-badge').textContent = `Skor Kuis: ${correctQuizCount} / ${quiz3Questions.length} Benar`;
+
+      const simBadge = document.getElementById('websec-sim-badge');
+      simBadge.textContent = simCount === 3 ? '✓ Semua 3 Skenario Diuji' : `${simCount} / 3 Skenario Diuji`;
+      if (simCount === 3) {
+        simBadge.className = 'text-xs font-mono px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-400 border border-emerald-500/30';
+      }
+
+      const allBanner = document.getElementById('all-ctf-banner');
+      if (mod4Done === mod4Total) {
+        allBanner.classList.remove('hidden');
+      } else {
+        allBanner.classList.add('hidden');
+      }
+    }
+
+    /**
+     * 4. PENJELASAN DETAIL MATERI BULAN 3 (UNTUK PEMULA)
+     */
+    const detailedWebContent = {
+      'w3-http': {
+        week: 'Minggu 9 • Pertemuan 9 (Dasar Komunikasi Web)',
+        title: 'Cara Kerja HTTP Request, Cookies, dan Session Token',
+        html: `
+          <div class="bg-slate-950/90 border border-slate-800 rounded-xl p-4">
+            <h4 class="font-bold text-cyan-400 mb-1.5"><i class="fa-solid fa-ticket mr-1.5"></i> Kenapa Website Bisa Ingat Akunmu Setelah Login?</h4>
+            <p>Protokol HTTP bersifat <em>stateless</em> (pelupa)—setiap kali kamu pindah halaman dari Beranda ke Profil, server sebenarnya lupa siapa kamu. Agar kamu tidak diminta mengetik username & password terus-menerus, server memberikan sepotong teks acak bernama <strong>Session Cookie</strong> (misal: <code class="text-cyan-300">session_id=9f8a7b6c</code>) yang disimpan oleh browser.</p>
+          </div>
+          <div>
+            <h4 class="font-bold text-white mb-1.5">Perbedaan Metode Pengiriman Data:</h4>
+            <ul class="list-disc pl-5 space-y-1.5">
+              <li><strong class="text-emerald-400">HTTP GET:</strong> Digunakan untuk meminta halaman atau mencari data. Parameter dikirim lewat baris alamat URL (contoh: <code class="text-cyan-300">/cari?buku=linux</code>). Jangan pernah mengirim password lewat GET!</li>
+              <li><strong class="text-amber-400">HTTP POST:</strong> Digunakan saat mengisi formulir login, upload foto, atau transfer data. Data disembunyikan di dalam badan paket (<em>Request Body</em>).</li>
+            </ul>
+          </div>
+          <div class="bg-rose-950/30 border border-rose-500/30 rounded-xl p-3.5 text-xs">
+            <strong class="text-rose-300 block mb-1"><i class="fa-solid fa-user-secret mr-1"></i> Pertahanan Cookie Penting:</strong>
+            Developer web yang baik selalu memasang bendera <code class="text-emerald-300">HttpOnly</code> dan <code class="text-emerald-300">Secure</code> pada cookie login agar tidak bisa dicuri oleh skrip JavaScript jahat!
+          </div>
+        `
+      },
+      'w3-sqli': {
+        week: 'Minggu 9 • Pertemuan 9 (OWASP Top 10 — Injection)',
+        title: 'Memahami SQL Injection (SQLi) & Pertahanannya',
+        html: `
+          <div class="bg-slate-950/90 border border-slate-800 rounded-xl p-4">
+            <h4 class="font-bold text-rose-400 mb-1.5"><i class="fa-solid fa-database mr-1.5"></i> Bagaimana Database Membaca Perintah Login?</h4>
+            <p>Website menyimpan daftar akun siswa di dalam database (seperti MySQL). Saat kamu login, kode backend menjalankan kalimat perintah SQL seperti ini:</p>
+            <pre class="bg-slate-900 p-2.5 rounded-lg text-xs text-cyan-300 mt-2 overflow-x-auto">SELECT * FROM users WHERE username = 'INPUT_USER' AND password = 'INPUT_PASS';</pre>
+          </div>
+          <div>
+            <h4 class="font-bold text-white mb-1.5">Apa yang Terjadi Jika Input Tidak Disaring?</h4>
+            <p>Jika penyerang mengetik <code class="text-rose-300">admin' OR '1'='1</code> di kotak username, tanda kutip tunggal <code class="text-amber-300">'</code> menutup perintah teks lebih awal, lalu <code class="text-emerald-300">OR '1'='1'</code> membuat syarat login <strong>selalu bernilai BENAR</strong> (karena 1 memang sama dengan 1). Akibatnya penyerang masuk sebagai admin tanpa tahu password!</p>
+          </div>
+          <div class="bg-emerald-950/30 border border-emerald-500/30 rounded-xl p-3.5 text-xs">
+            <strong class="text-emerald-300 block mb-1"><i class="fa-solid fa-shield-halved mr-1"></i> Cara Menambal Celah SQLi:</strong>
+            Gunakan <strong>Prepared Statements (Parameterized Queries)</strong>. Dengan metode ini, database memisahkan antara struktur perintah SQL dan data input pengguna, sehingga karakter <code class="text-cyan-300">' OR '1'='1</code> hanya dianggap sebagai nama biasa, bukan perintah.
+          </div>
+        `
+      },
+      'w3-xss': {
+        week: 'Minggu 10 • Pertemuan 10 (OWASP Top 10 — XSS)',
+        title: 'Cross-Site Scripting (XSS): Bahaya Menyisipkan JavaScript',
+        html: `
+          <div class="bg-slate-950/90 border border-slate-800 rounded-xl p-4">
+            <h4 class="font-bold text-amber-400 mb-1.5"><i class="fa-brands fa-js mr-1.5"></i> Mengapa Tag &lt;script&gt; Berbahaya di Kotak Komentar?</h4>
+            <p>Browser web menerjemahkan kode HTML dan JavaScript untuk membuat tampilan interaktif. Jika website menampilkan tulisan pengguna mentah-mentah tanpa mengubah simbol <code class="text-amber-300">&lt;</code> dan <code class="text-amber-300">&gt;</code>, browser tidak bisa membedakan mana tulisan biasa dan mana kode program milik developer!</p>
+          </div>
+          <div>
+            <h4 class="font-bold text-white mb-1.5">2 Jenis Utama Serangan XSS:</h4>
+            <ul class="list-disc pl-5 space-y-1.5">
+              <li><strong class="text-amber-400">Reflected XSS:</strong> Terjadi pada fitur pencarian atau pesan error URL. Korban harus mengklik link jebakan yang sudah disisipi skrip.</li>
+              <li><strong class="text-rose-400">Stored XSS:</strong> Jauh lebih berbahaya! Skrip jahat disimpan di database (misalnya di kolom komentar forum) dan otomatis menyerang setiap orang yang membuka halaman tersebut.</li>
+            </ul>
+          </div>
+          <div class="bg-emerald-950/30 border border-emerald-500/30 rounded-xl p-3.5 text-xs">
+            <strong class="text-emerald-300 block mb-1"><i class="fa-solid fa-code mr-1"></i> Cara Mencegah XSS:</strong>
+            Lakukan <strong>Context-Aware Output Encoding</strong> (mengubah simbol <code class="text-cyan-300">&lt;</code> menjadi entitas aman <code class="text-cyan-300">&amp;lt;</code>) serta terapkan <em>Content Security Policy (CSP)</em>.
+          </div>
+        `
+      },
+      'w3-idor': {
+        week: 'Minggu 10 • Pertemuan 10 (OWASP #1 — Broken Access Control)',
+        title: 'Broken Access Control & Celah IDOR',
+        html: `
+          <div class="bg-slate-950/90 border border-slate-800 rounded-xl p-4">
+            <h4 class="font-bold text-purple-400 mb-1.5"><i class="fa-solid fa-id-badge mr-1.5"></i> Autentikasi vs Otorisasi (Sering Tertukar!)</h4>
+            <ul class="list-disc pl-5 space-y-1">
+              <li><strong>Autentikasi (Authentication):</strong> Membuktikan <em>"Siapa kamu?"</em> (proses login username & password).</li>
+              <li><strong>Otorisasi (Authorization):</strong> Mengecek <em>"Apa saja yang boleh kamu buka?"</em> (siswa biasa tidak boleh membuka menu nilai guru).</li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="font-bold text-white mb-1.5">Apa Itu Celah IDOR?</h4>
+            <p><strong>IDOR (Insecure Direct Object Reference)</strong> terjadi ketika aplikasi hanya mengecek apakah pengguna sudah login, tetapi lupa mengecek apakah data <code class="text-purple-300">id=102</code> yang diminta di URL benar-benar milik pengguna yang sedang login atau milik orang lain.</p>
+          </div>
+        `
+      },
+      'w3-lfi': {
+        week: 'Minggu 11 • Pertemuan 11 (Path Manipulation)',
+        title: 'Directory Traversal (Path Traversal)',
+        html: `
+          <div class="bg-slate-950/90 border border-slate-800 rounded-xl p-4">
+            <h4 class="font-bold text-teal-400 mb-1.5"><i class="fa-solid fa-folder-tree mr-1.5"></i> Ingat Perintah Linux "cd .."?</h4>
+            <p>Di Linux yang kita pelajari di Bulan 2, tanda <code class="text-cyan-300">..</code> berarti naik satu tingkat ke folder induk di atasnya. Jika website memiliki fitur unduh dokumen seperti <code class="text-teal-300">download.php?file=jadwal.pdf</code>, penyerang bisa memasukkan <code class="text-rose-300">../../../../etc/passwd</code> untuk melompat keluar dari folder web dan membaca file konfigurasi server!</p>
+          </div>
+          <div class="bg-emerald-950/30 border border-emerald-500/30 rounded-xl p-3.5 text-xs">
+            <strong class="text-emerald-300 block mb-1"><i class="fa-solid fa-shield-halved mr-1"></i> Pencegahan:</strong>
+            Jangan menerima jalur file mentah dari URL. Gunakan pemetaan ID angka (misal <code class="text-cyan-300">?doc_id=1</code>) atau fungsi <code class="text-cyan-300">basename()</code> untuk membuang karakter <code class="text-rose-300">../</code>.
+          </div>
+        `
+      },
+      'w3-cmdi': {
+        week: 'Minggu 11 • Pertemuan 11 (Server Execution Flaw)',
+        title: 'OS Command Injection',
+        html: `
+          <div class="bg-slate-950/90 border border-slate-800 rounded-xl p-4">
+            <h4 class="font-bold text-orange-400 mb-1.5"><i class="fa-solid fa-terminal mr-1.5"></i> Ketika Web Memanggil Terminal Linux Secara Langsung</h4>
+            <p>Beberapa halaman admin router atau diagnostik jaringan menjalankan perintah Linux di balik layar, misalnya: <code class="text-cyan-300">ping -c 3 [INPUT_IP]</code>. Di bash Linux, karakter seperti <code class="text-rose-300">;</code>, <code class="text-rose-300">&amp;&amp;</code>, atau <code class="text-rose-300">|</code> berfungsi menggabungkan dua perintah sekaligus dalam satu baris.</p>
+          </div>
+          <div>
+            <h4 class="font-bold text-white mb-1.5">Dampak Serangan:</h4>
+            <p>Jika penyerang mengetik <code class="text-rose-300">127.0.0.1; cat /etc/hosts</code>, server akan menjalankan perintah <code class="text-cyan-300">ping</code> terlebih dahulu, lalu langsung mengeksekusi perintah kedua milik penyerang!</p>
+          </div>
+        `
+      },
+      'w3-crypto': {
+        week: 'Minggu 12 • Pertemuan 12 (Kriptografi Dasar)',
+        title: 'Membedakan Encoding, Enkripsi, dan Hashing',
+        html: `
+          <div class="bg-slate-950/90 border border-slate-800 rounded-xl p-4 space-y-2">
+            <h4 class="font-bold text-emerald-400"><i class="fa-solid fa-key mr-1.5"></i> Tiga Istilah yang Wajib Dibedakan dengan Tepat:</h4>
+            <p>1. <strong class="text-cyan-400">Encoding (Base64, Hex, URL Encode):</strong> Tujuannya agar data aman dikirim lewat jaringan tanpa rusak karakter. <strong>Bukan pengamanan rahasia</strong> karena tidak memakai kunci.</p>
+            <p>2. <strong class="text-amber-400">Enkripsi (AES, RSA):</strong> Mengacak data menggunakan <strong>Kunci Rahasia (Key)</strong>. Data bisa dikembalikan ke bentuk asli (<em>decrypt</em>) hanya oleh pihak yang memegang kunci.</p>
+            <p>3. <strong class="text-emerald-400">Hashing (SHA-256, Bcrypt):</strong> Mengubah password menjadi sidik jari digital dengan panjang tetap. Bersifat <strong>satu arah (tidak bisa di-decrypt)</strong>. Ditambah <em>Salt</em> (bumbu karakter acak) agar password kembar menghasilkan hash yang berbeda.</p>
+          </div>
+        `
+      },
+      'w3-osint': {
+        week: 'Minggu 12 • Pertemuan 12 (Reconnaissance & OSINT)',
+        title: 'OSINT (Open Source Intelligence) & Informasi Publik',
+        html: `
+          <div class="bg-slate-950/90 border border-slate-800 rounded-xl p-4">
+            <h4 class="font-bold text-sky-400 mb-1.5"><i class="fa-solid fa-eye mr-1.5"></i> Mengumpulkan Informasi Secara Legal dari Sumber Terbuka</h4>
+            <p>Sebelum melakukan audit keamanan (<em>Pentesting</em>), tahap pertama adalah <strong>Reconnaissance</strong> (pengintaian informasi publik). Banyak kebocoran data terjadi bukan karena firewall dijebol, melainkan karena admin tidak sengaja meninggalkan file sensitif di area publik:</p>
+          </div>
+          <ul class="list-disc pl-5 space-y-1.5 text-xs">
+            <li><strong class="text-sky-400">File <code>robots.txt</code>:</strong> Berisi daftar folder yang dilarang untuk mesin pencari Google, seperti <code>Disallow: /panel-rahasia/</code>.</li>
+            <li><strong class="text-amber-400">Komentar Kode Sumber HTML (<code>Ctrl + U</code>):</strong> Developer kadang lupa menghapus catatan password uji coba di dalam komentar <code>&lt;!-- ... --&gt;</code> pada halaman web.</li>
+            <li><strong class="text-emerald-400">Metadata EXIF Foto:</strong> Foto yang diunggah mentah ke internet bisa menyimpan lokasi GPS dan jenis kamera pengambilnya.</li>
+          </ul>
+        `
+      }
+    };
+
+    let activeDetailCardId = null;
+
+    function openDetailModal(cardId) {
+      const data = detailedWebContent[cardId];
+      if (!data) return;
+      activeDetailCardId = cardId;
+
+      document.getElementById('detail-week-badge').textContent = data.week;
+      document.getElementById('detail-title').textContent = data.title;
+      document.getElementById('detail-body').innerHTML = data.html;
+
+      const modal = document.getElementById('detail-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeDetailModal() {
+      const modal = document.getElementById('detail-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      activeDetailCardId = null;
+    }
+
+    function markDetailDone() {
+      if (activeDetailCardId && !appState.materials[activeDetailCardId]) {
+        appState.materials[activeDetailCardId] = true;
+        saveState34();
+        renderMaterialCards();
+        showToast('Materi Dipahami!', 'Progres kurikulum Bulan 3 berhasil ditambahkan.');
+      }
+      closeDetailModal();
+    }
+
+    function toggleMaterial(cardId) {
+      appState.materials[cardId] = !appState.materials[cardId];
+      saveState34();
+      renderMaterialCards();
+      if (appState.materials[cardId]) {
+        showToast('Materi Dipahami!', 'Progres kurikulum Bulan 3 berhasil ditambahkan.');
+      }
+    }
+
+    function renderMaterialCards() {
+      Object.keys(appState.materials).forEach(cardId => {
+        const isDone = appState.materials[cardId];
+        const statusEl = document.getElementById(`status-${cardId}`);
+        const btnEl = document.getElementById(`btn-${cardId}`);
+        if (!statusEl || !btnEl) return;
+
+        if (isDone) {
+          statusEl.textContent = '✓ Paham';
+          statusEl.className = 'text-xs px-2.5 py-1 rounded-full bg-emerald-500/15 text-emerald-400 border border-emerald-500/30 font-semibold shrink-0';
+          btnEl.innerHTML = '<i class="fa-solid fa-circle-check text-emerald-400"></i> Sudah Dipahami (Klik untuk batal)';
+          btnEl.className = 'w-full py-2.5 px-4 rounded-xl text-xs font-semibold bg-emerald-500/15 border border-emerald-500/40 text-emerald-300 transition flex items-center justify-center gap-2';
+        } else {
+          statusEl.textContent = 'Belum dibaca';
+          statusEl.className = 'text-xs px-2.5 py-1 rounded-full bg-slate-800 text-slate-400 font-medium shrink-0';
+          btnEl.innerHTML = '<i class="fa-regular fa-circle-check"></i> Tandai Sudah Paham';
+          btnEl.className = 'w-full py-2.5 px-4 rounded-xl text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-slate-200 transition flex items-center justify-center gap-2';
+        }
+      });
+    }
+
+    /**
+     * 5. SIMULATOR INTERAKTIF OWASP LAB (SQLi, XSS, IDOR)
+     */
+    function switchSimScenario(type) {
+      ['sqli', 'xss', 'idor'].forEach(key => {
+        const panel = document.getElementById(`sim-panel-${key}`);
+        const btn = document.getElementById(`sim-tab-${key}`);
+        if (key === type) {
+          panel.classList.remove('hidden');
+          panel.classList.add('grid');
+          btn.className = 'px-3.5 py-2 rounded-xl text-xs font-bold bg-purple-500/20 text-purple-300 border border-purple-500/40 transition';
+        } else {
+          panel.classList.add('hidden');
+          panel.classList.remove('grid');
+          btn.className = 'px-3.5 py-2 rounded-xl text-xs font-bold bg-slate-900 text-slate-400 border border-slate-800 hover:text-slate-200 transition';
+        }
+      });
+    }
+
+    function togglePatchMode() {
+      patchModeEnabled = !patchModeEnabled;
+      const btn = document.getElementById('btn-toggle-patch');
+      if (patchModeEnabled) {
+        btn.innerHTML = '<i class="fa-solid fa-shield-halved mr-1"></i> AMAN (Secure Patch Aktif)';
+        btn.className = 'px-3 py-1 rounded-lg text-xs font-mono font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 transition';
+        showToast('Mode Pertahanan Aktif', 'Prepared Statements, HTML Encoding & Access Control telah diaktifkan!', 'info');
+      } else {
+        btn.innerHTML = '<i class="fa-solid fa-lock-open mr-1"></i> RENTAN (Vulnerable)';
+        btn.className = 'px-3 py-1 rounded-lg text-xs font-mono font-bold bg-rose-500/20 text-rose-300 border border-rose-500/40 transition';
+      }
+    }
+
+    function markSimScenarioDone(key) {
+      if (!appState.simTested[key]) {
+        appState.simTested[key] = true;
+        saveState34();
+        const doneCount = Object.values(appState.simTested).filter(Boolean).length;
+        if (doneCount === 3) {
+          showToast('Simulator OWASP Selesai!', 'Kamu telah mempraktikkan SQLi, XSS, dan IDOR.');
+        }
+      }
+    }
+
+    // Skenario 1: SQL Injection
+    function fillSqliPayload() {
+      document.getElementById('sqli-user').value = "admin' OR '1'='1";
+      document.getElementById('sqli-pass').value = "bebas";
+    }
+
+    function runSqliSim() {
+      const user = document.getElementById('sqli-user').value;
+      const pass = document.getElementById('sqli-pass').value;
+      const qBox = document.getElementById('sqli-query-preview');
+      const resBox = document.getElementById('sqli-result-box');
+
+      const hasSqli = /'\s*or\s*'1'\s*=\s*'1|'\s*or\s*1\s*=\s*1/i.test(user) || /'\s*or\s*'1'\s*=\s*'1/i.test(pass);
+
+      if (patchModeEnabled) {
+        qBox.textContent = `// Prepared Statement (Aman):\n$stmt = $pdo->prepare("SELECT * FROM users WHERE username = ? AND password = ?");\n$stmt->execute(["${user}", "${pass}"]);`;
+        resBox.className = 'p-3 rounded-lg bg-emerald-950/50 border border-emerald-500/40 text-emerald-200';
+        resBox.innerHTML = `<strong>🛡️ SERANGAN DIBLOKIR:</strong> Input <code>${escapeHtml(user)}</code> diperlakukan murni sebagai teks biasa. Login ditolak karena username tidak cocok!`;
+        markSimScenarioDone('sqli');
+      } else {
+        qBox.textContent = `SELECT * FROM users WHERE username = '${user}' AND password = '${pass}';`;
+        if (hasSqli) {
+          resBox.className = 'p-3 rounded-lg bg-rose-950/60 border border-rose-500/50 text-rose-200';
+          resBox.innerHTML = `<strong>⚠️ SQL INJECTION BERHASIL!</strong> Karena syarat <code>'1'='1'</code> selalu bernilai TRUE, kamu berhasil masuk sebagai <strong>Administrator</strong> tanpa password! Coba aktifkan tombol <em>Mode Pertahanan</em> di atas untuk menambalnya.`;
+          markSimScenarioDone('sqli');
+        } else {
+          resBox.className = 'p-3 rounded-lg bg-slate-900 border border-slate-700 text-slate-300';
+          resBox.innerHTML = `<strong>❌ Login Gagal:</strong> Username atau password salah. Coba klik tombol <em>Isi Payload</em> untuk menguji celah SQLi.`;
+        }
+      }
+    }
+
+    // Skenario 2: XSS
+    function fillXssPayload() {
+      document.getElementById('xss-input').value = "<script>alert('XSS')<\/script>";
+    }
+
+    function runXssSim() {
+      const val = document.getElementById('xss-input').value;
+      const htmlBox = document.getElementById('xss-html-preview');
+      const resBox = document.getElementById('xss-result-box');
+
+      const hasScript = /<script>|onerror=|onload=/i.test(val);
+
+      if (patchModeEnabled) {
+        const encoded = val.replace(/</g, '&lt;').replace(/>/g, '&gt;');
+        htmlBox.textContent = `<!-- HTML Output Encoding Aktif -->\n<p>Hasil pencarian untuk: ${encoded}</p>`;
+        resBox.className = 'p-3 rounded-lg bg-emerald-950/50 border border-emerald-500/40 text-emerald-200';
+        resBox.innerHTML = `<strong>🛡️ XSS DICEGAH:</strong> Tag <code>&lt;script&gt;</code> diubah menjadi karakter teks aman (<code>&amp;lt;script&amp;gt;</code>) sehingga browser hanya menampilkannya sebagai tulisan, tidak dieksekusi!`;
+        markSimScenarioDone('xss');
+      } else {
+        htmlBox.textContent = `<p>Hasil pencarian untuk: ${val}</p>`;
+        if (hasScript) {
+          resBox.className = 'p-3 rounded-lg bg-amber-950/60 border border-amber-500/50 text-amber-200';
+          resBox.innerHTML = `<strong>⚠️ REFLECTED XSS TERPICU!</strong> Browser mengeksekusi kode JavaScript yang kamu sisipkan! Dalam skenario nyata, skrip ini bisa membaca <code>document.cookie</code> korban.`;
+          markSimScenarioDone('xss');
+        } else {
+          resBox.className = 'p-3 rounded-lg bg-slate-900 border border-slate-700 text-slate-300';
+          resBox.innerHTML = `Menampilkan hasil pencarian normal untuk: <strong>${escapeHtml(val)}</strong>.`;
+        }
+      }
+    }
+
+    // Skenario 3: IDOR
+    function fillIdorPayload() {
+      document.getElementById('idor-id-input').value = "1";
+    }
+
+    function runIdorSim() {
+      const reqId = document.getElementById('idor-id-input').value.trim();
+      const codeBox = document.getElementById('idor-code-preview');
+      const resBox = document.getElementById('idor-result-box');
+
+      if (patchModeEnabled) {
+        codeBox.textContent = `// Access Control Check Aktif:\nif ($_SESSION['user_id'] !== ${reqId}) {\n  return http_response_code(403); // Forbidden!\n}`;
+        if (reqId !== '101') {
+          resBox.className = 'p-3 rounded-lg bg-emerald-950/50 border border-emerald-500/40 text-emerald-200';
+          resBox.innerHTML = `<strong>🛡️ 403 FORBIDDEN (AKSES DITOLAK):</strong> Server mendeteksi bahwa akun <code>Siswa_101</code> tidak memiliki izin melihat data milik <code>ID ${escapeHtml(reqId)}</code>!`;
+          markSimScenarioDone('idor');
+        } else {
+          resBox.className = 'p-3 rounded-lg bg-slate-900 border border-slate-700 text-slate-200';
+          resBox.innerHTML = `<strong>✓ Data Sah Milikmu (ID 101):</strong> Nama: Siswa_101 | Nilai Rata-Rata: 89.5`;
+        }
+      } else {
+        codeBox.textContent = `// Tanpa Pengecekan Kepemilikan Sesi (Rentan IDOR):\nSELECT nama, role, catatan_rahasia FROM users WHERE id = ${reqId};`;
+        if (reqId === '1') {
+          resBox.className = 'p-3 rounded-lg bg-purple-950/60 border border-purple-500/50 text-purple-200';
+          resBox.innerHTML = `<strong>⚠️ CELAH IDOR TERBUKTI!</strong> Kamu berhasil mengakses profil rahasia <strong>ID 1 (Super Admin Smansapa)</strong> hanya dengan mengganti angka parameter di URL!`;
+          markSimScenarioDone('idor');
+        } else if (reqId === '101') {
+          resBox.className = 'p-3 rounded-lg bg-slate-900 border border-slate-700 text-slate-200';
+          resBox.innerHTML = `<strong>Profil Anda (ID 101):</strong> Nama: Siswa_101 | Kelas: XI-3 | Nilai Rata-Rata: 89.5. Coba ubah ID ke <code>1</code>!`;
+        } else {
+          resBox.className = 'p-3 rounded-lg bg-purple-950/40 border border-purple-500/30 text-purple-200';
+          resBox.innerHTML = `<strong>⚠️ Kebocoran Data ID ${escapeHtml(reqId)}:</strong> Kamu melihat data milik pengguna lain tanpa izin!`;
+          markSimScenarioDone('idor');
+        }
+      }
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;');
+    }
+
+    /**
+     * 6. UJIAN EVALUASI BULAN 3 (6 SOAL)
+     */
+    const quiz3Questions = [
+      {
+        question: '1. [Minggu 9] Apa cara pertahanan paling efektif bagi programmer web untuk mencegah serangan SQL Injection pada formulir login?',
+        options: [
+          'Mengganti warna tombol login menjadi hijau',
+          'Menggunakan Prepared Statements (Parameterized Queries)',
+          'Menyembunyikan kotak password dengan CSS',
+          'Mematikan koneksi internet server'
+        ],
+        correct: 1,
+        explanation: 'Tepat! Prepared Statements memisahkan struktur perintah SQL dari input user sehingga karakter seperti tanda kutip tunggal tidak pernah dieksekusi sebagai kode SQL.'
+      },
+      {
+        question: '2. [Minggu 10] Jika seorang penyerang menyisipkan kode <script> pada kolom komentar website dan tersimpan permanen di database sehingga menyerang setiap pengunjung, serangan ini disebut...',
+        options: [
+          'Stored XSS (Persistent XSS)',
+          'ARP Spoofing',
+          'Port Scanning',
+          'DNS Cache Poisoning'
+        ],
+        correct: 0,
+        explanation: 'Benar! Stored XSS terjadi karena payload JavaScript disimpan di server/database dan dieksekusi otomatis di browser setiap korban yang membuka halaman tersebut.'
+      },
+      {
+        question: '3. [Minggu 10] Kamu login sebagai siswa dengan ID 105, lalu mengganti alamat URL menjadi /profil?id=106 dan ternyata profil siswa lain terbuka bebas. Kerentanan ini dikenal sebagai...',
+        options: [
+          'Brute Force Attack',
+          'IDOR (Insecure Direct Object Reference)',
+          'DDoS SYN Flood',
+          'MAC Flooding'
+        ],
+        correct: 1,
+        explanation: 'Mantap! IDOR termasuk dalam kategori Broken Access Control (peringkat #1 OWASP Top 10) karena aplikasi gagal memverifikasi otorisasi pemilik data.'
+      },
+      {
+        question: '4. [Minggu 11] Karakter khusus apa yang sering digunakan penyerang dalam celah Directory Traversal untuk keluar dari direktori web menuju folder induk di atasnya?',
+        options: [
+          '../ (titik-titik garis miring)',
+          '@@ (double at)',
+          '## (double hash)',
+          '$$ (double dollar)'
+        ],
+        correct: 0,
+        explanation: 'Tepat sekali! Urutan "../" memerintahkan sistem file berpindah naik satu direktori ke atas.'
+      },
+      {
+        question: '5. [Minggu 12] Mengapa Base64 TIDAK BOLEH digunakan untuk mengamankan password pengguna di dalam database?',
+        options: [
+          'Karena Base64 hanya bisa mengenkripsi angka saja',
+          'Karena Base64 adalah metode encoding yang dapat dikembalikan (decode) siapa saja tanpa kunci rahasia',
+          'Karena Base64 membutuhkan komputer super mahal',
+          'Karena Base64 menghapus semua huruf vokal'
+        ],
+        correct: 1,
+        explanation: 'Benar! Base64 hanyalah encoding untuk pengubahan format teks. Untuk menyimpan password, gunakan algoritma Hashing satu arah yang kuat seperti Bcrypt atau Argon2.'
+      },
+      {
+        question: '6. [Minggu 12] File publik standar di root website yang sering dicek saat tahap OSINT/Reconnaissance karena berisi daftar folder yang disembunyikan dari mesin pencari adalah...',
+        options: [
+          'virus.exe',
+          'robots.txt',
+          'gambar.jpg',
+          'lagu.mp3'
+        ],
+        correct: 1,
+        explanation: 'Sempurna! File robots.txt sering mencantumkan baris "Disallow: /folder-rahasia/" yang justru memberi petunjuk lokasi panel admin kepada auditor keamanan.'
+      }
+    ];
+
+    function renderQuiz3() {
+      const container = document.getElementById('quiz3-container');
+      container.innerHTML = '';
+
+      quiz3Questions.forEach((item, qIdx) => {
+        const userChoice = appState.quizAnswers[qIdx];
+        const hasAnswered = userChoice !== undefined;
+        const isCorrect = userChoice === item.correct;
+
+        const qDiv = document.createElement('div');
+        qDiv.className = 'bg-slate-950/70 border border-slate-800 rounded-xl p-4 sm:p-5';
+
+        let optionsHtml = '';
+        item.options.forEach((opt, optIdx) => {
+          let btnClass = 'bg-slate-900 hover:bg-slate-800 border-slate-700/80 text-slate-200';
+          let badgeIcon = `<span class="w-6 h-6 rounded-lg bg-slate-800 text-slate-400 font-mono text-xs flex items-center justify-center shrink-0">${String.fromCharCode(65 + optIdx)}</span>`;
+
+          if (hasAnswered) {
+            if (optIdx === item.correct) {
+              btnClass = 'bg-emerald-500/15 border-emerald-500/60 text-emerald-200';
+              badgeIcon = `<span class="w-6 h-6 rounded-lg bg-emerald-500 text-slate-950 font-bold text-xs flex items-center justify-center shrink-0"><i class="fa-solid fa-check"></i></span>`;
+            } else if (optIdx === userChoice && !isCorrect) {
+              btnClass = 'bg-rose-500/15 border-rose-500/60 text-rose-200';
+              badgeIcon = `<span class="w-6 h-6 rounded-lg bg-rose-500 text-white font-bold text-xs flex items-center justify-center shrink-0"><i class="fa-solid fa-xmark"></i></span>`;
+            } else {
+              btnClass = 'bg-slate-900/40 border-slate-800/60 text-slate-500';
+            }
+          }
+
+          optionsHtml += `
+            <button onclick="answerQuiz3(${qIdx}, ${optIdx})" class="w-full text-left p-3 rounded-xl border ${btnClass} transition flex items-center gap-3 text-xs sm:text-sm">
+              ${badgeIcon}
+              <span>${opt}</span>
+            </button>
+          `;
+        });
+
+        const feedbackHtml = hasAnswered ? `
+          <div class="mt-3 p-3 rounded-xl text-xs leading-relaxed ${isCorrect ? 'bg-emerald-950/50 border border-emerald-500/30 text-emerald-200' : 'bg-rose-950/50 border border-rose-500/30 text-rose-200'}">
+            <strong class="block mb-0.5">${isCorrect ? '✓ Jawaban Benar!' : '✗ Kurang Tepat — Simak penjelasannya:'}</strong>
+            ${item.explanation}
+          </div>
+        ` : '';
+
+        qDiv.innerHTML = `
+          <p class="font-semibold text-white text-sm sm:text-base mb-3">${item.question}</p>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-2.5">${optionsHtml}</div>
+          ${feedbackHtml}
+        `;
+        container.appendChild(qDiv);
+      });
+    }
+
+    function answerQuiz3(qIdx, optIdx) {
+      appState.quizAnswers[qIdx] = optIdx;
+      saveState34();
+      renderQuiz3();
+
+      const allCorrect = quiz3Questions.every((q, idx) => appState.quizAnswers[idx] === q.correct);
+      if (allCorrect) {
+        showToast('Ujian Bulan 3 Lulus!', 'Seluruh 6 soal Web Security terjawab benar.');
+      }
+    }
+
+    /**
+     * 7. BULAN 4: MINI-CYBERCHEF (KRIPTOGRAFI & ENCODING DEKODER)
+     */
+    function updateCaesarShift() {
+      const val = document.getElementById('caesar-shift-input').value;
+      document.getElementById('caesar-shift-val').textContent = val;
+      runCipherTool();
+    }
+
+    function caesarDecode(str, shift) {
+      const s = ((shift % 26) + 26) % 26;
+      return str.replace(/[a-zA-Z]/g, char => {
+        const base = char <= 'Z' ? 65 : 97;
+        return String.fromCharCode(((char.charCodeAt(0) - base - s + 26) % 26) + base);
+      });
+    }
+
+    function runCipherTool() {
+      const mode = document.getElementById('cipher-mode').value;
+      const input = document.getElementById('cipher-input').value;
+      const outEl = document.getElementById('cipher-output');
+      const shiftBox = document.getElementById('caesar-shift-box');
+
+      if (mode === 'caesar_dec') {
+        shiftBox.classList.remove('hidden');
+      } else {
+        shiftBox.classList.add('hidden');
+      }
+
+      if (!input.trim()) {
+        outEl.value = '';
+        return;
+      }
+
+      try {
+        if (mode === 'b64_dec') {
+          outEl.value = decodeURIComponent(escape(atob(input.trim())));
+        } else if (mode === 'b64_enc') {
+          outEl.value = btoa(unescape(encodeURIComponent(input)));
+        } else if (mode === 'caesar_dec') {
+          const shift = parseInt(document.getElementById('caesar-shift-input').value, 10) || 3;
+          outEl.value = caesarDecode(input, shift);
+        } else if (mode === 'hex_dec') {
+          const cleanHex = input.replace(/[^0-9a-fA-F]/g, '');
+          let str = '';
+          for (let i = 0; i < cleanHex.length; i += 2) {
+            str += String.fromCharCode(parseInt(cleanHex.substr(i, 2), 16));
+          }
+          outEl.value = str;
+        } else if (mode === 'reverse') {
+          outEl.value = input.split('').reverse().join('');
+        }
+      } catch (e) {
+        outEl.value = '[Format input tidak valid untuk metode ini]';
+      }
+    }
+
+    function clearCipherTool() {
+      document.getElementById('cipher-input').value = '';
+      document.getElementById('cipher-output').value = '';
+    }
+
+    function copyCipherOutput() {
+      const outEl = document.getElementById('cipher-output');
+      if (!outEl.value) return;
+      outEl.select();
+      try {
+        document.execCommand('copy');
+        showToast('Tersalin!', 'Hasil dekode berhasil disalin ke clipboard.', 'info');
+      } catch (e) {}
+    }
+
+    /**
+     * 8. BULAN 4: 10 TANTANGAN CTF BERTINGKAT (MINGGU 13–16)
+     */
+    const ctfChallenges = [
+      {
+        id: 1,
+        cat: 'crypto',
+        week: 'Minggu 13 • Cryptography 100',
+        title: '1. Pesan Base64 dari Server Sekolah',
+        desc: 'Tim jaringan Smansapa mencegat paket teks yang di-encode dengan Base64. Gunakan Mini-CyberChef di sebelah kiri untuk membacanya!',
+        artifactLabel: 'Ciphertext Base64:',
+        artifact: 'U01BTlNBUEF7YmFzZTY0X2J1a2FuX2Vua3JpcHNpfQ==',
+        hint: 'Pilih mode "Base64 Decode" pada Mini-CyberChef di sebelah kiri.',
+        flag: 'SMANSAPA{base64_bukan_enkripsi}'
+      },
+      {
+        id: 2,
+        cat: 'crypto',
+        week: 'Minggu 13 • Cryptography 150',
+        title: '2. Sandi Kaisar Romawi (Caesar Cipher)',
+        desc: 'Pesan rahasia berikut digeser sejauh 3 huruf ke depan (Shift = 3) oleh pengirimnya. Kembalikan ke teks asli!',
+        artifactLabel: 'Ciphertext Caesar (Shift 3):',
+        artifact: 'VPDQVDSD{fdhvdu_flskhu_vpdq1sdfhw}',
+        hint: 'Pilih "Caesar Cipher Decode" dan atur slider Shift ke angka 3.',
+        flag: 'SMANSAPA{caesar_cipher_sman1pacet}'
+      },
+      {
+        id: 3,
+        cat: 'crypto',
+        week: 'Minggu 13 • Cryptography 200',
+        title: '3. Memori Hexadecimal',
+        desc: 'Sebuah dump memori perangkat keras menampilkan deretan angka Hexadecimal berikut. Ubah menjadi karakter ASCII!',
+        artifactLabel: 'Hex Dump:',
+        artifact: '53 4d 41 4e 53 41 50 41 7b 68 65 78 5f 61 73 63 69 69 5f 6d 61 73 74 65 72 7d',
+        hint: 'Pilih mode "Hexadecimal Decode" di Mini-CyberChef.',
+        flag: 'SMANSAPA{hex_ascii_master}'
+      },
+      {
+        id: 4,
+        cat: 'web',
+        week: 'Minggu 14 • Web Source 150',
+        title: '4. Komentar Developer yang Tertinggal',
+        desc: 'Seorang programmer lupa menghapus catatan rahasia di dalam kode sumber HTML halaman beranda berikut. Temukan Flag-nya!',
+        artifactLabel: 'Potongan Source Code HTML:',
+        artifact: '<!DOCTYPE html>\n<html>\n<body>\n  <h1>Portal Siswa SMAN 1 Pacet</h1>\n  <!-- TODO: hapus flag uji coba sebelum rilis: SMANSAPA{inspeksi_kode_html} -->\n</body>\n</html>',
+        hint: 'Perhatikan bagian komentar HTML <!-- ... -->.',
+        flag: 'SMANSAPA{inspeksi_kode_html}'
+      },
+      {
+        id: 5,
+        cat: 'web',
+        week: 'Minggu 14 • OSINT & Recon 200',
+        title: '5. Rahasia di Balik robots.txt',
+        desc: 'Hasil pemindaian file robots.txt pada server uji coba menampilkan daftar direktori tersembunyi beserta kunci aksesnya:',
+        artifactLabel: 'Isi File https://lab.smansapa.local/robots.txt:',
+        artifact: 'User-agent: *\nDisallow: /admin-backup/\n# Catatan Admin: Kode cadangan = SMANSAPA{robots_txt_bocor_halus}',
+        hint: 'Baca baris komentar admin pada robots.txt di atas.',
+        flag: 'SMANSAPA{robots_txt_bocor_halus}'
+      },
+      {
+        id: 6,
+        cat: 'web',
+        week: 'Minggu 14 • HTTP Headers 250',
+        title: '6. Penyusup di HTTP Response Header',
+        desc: 'Terkadang flag tidak muncul di layar website, melainkan diselipkan oleh server di dalam HTTP Response Header kustom!',
+        artifactLabel: 'HTTP/1.1 200 OK Response Headers:',
+        artifact: 'Server: nginx/1.24.0\nContent-Type: text/html; charset=UTF-8\nX-Powered-By: Smansapa-Cyber\nX-Secret-Flag: SMANSAPA{http_header_inspector}',
+        hint: 'Periksa header kustom berawalan X-Secret-Flag.',
+        flag: 'SMANSAPA{http_header_inspector}'
+      },
+      {
+        id: 7,
+        cat: 'web',
+        week: 'Minggu 15 • Session & Cookie 300',
+        title: '7. Cookie Sesi Ter-encode',
+        desc: 'Saat memeriksa DevTools > Application > Cookies, ditemukan nilai cookie sesi bernama "user_token" yang di-encode Base64:',
+        artifactLabel: 'Cookie user_token:',
+        artifact: 'U01BTlNBUEF7Y29va2llX2Jhc2U2NF90ZXJidWthfQ==',
+        hint: 'Decode nilai user_token tersebut menggunakan Base64 Decode.',
+        flag: 'SMANSAPA{cookie_base64_terbuka}'
+      },
+      {
+        id: 8,
+        cat: 'web',
+        week: 'Minggu 15 • Log Forensics 300',
+        title: '8. Jejak Serangan SQLi di Access Log',
+        desc: 'Sebuah serangan SQL Injection berhasil dicegah WAF, namun meninggalkan jejak kode Hexadecimal di log URL:',
+        artifactLabel: 'Apache Access Log:',
+        artifact: '192.168.10.99 - - [15/Dec/2026:14:22:01] "GET /login?debug_hex=534d414e534150417b7761665f6c6f675f64657465637465647d HTTP/1.1" 403',
+        hint: 'Ambil nilai parameter debug_hex lalu masukkan ke Hexadecimal Decode.',
+        flag: 'SMANSAPA{waf_log_detected}'
+      },
+      {
+        id: 9,
+        cat: 'boss',
+        week: 'Minggu 16 • Multi-Layer Crypto 400',
+        title: '9. Tantangan Berlapis: Reverse + Base64',
+        desc: 'Teks rahasia di bawah ini dibalik urutannya terlebih dahulu, kemudian di-encode dengan Base64. Kupas kedua lapisannya!',
+        artifactLabel: 'Payload Berlapis:',
+        artifact: 'fXNpbnJhaF93b3JfZWRvY2VkX2l0bHVte1BBUEFTTkFNUw==',
+        hint: 'Langkah 1: Base64 Decode dulu. Langkah 2: Gunakan mode "Reverse Text" pada hasilnya!',
+        flag: 'SMANSAPA{multi_decode_row_harnis}'
+      },
+      {
+        id: 10,
+        cat: 'boss',
+        week: 'Minggu 16 • Final Boss CTF 500',
+        title: '10. Final Boss: Investigasi Paket Insiden Smansapa',
+        desc: 'Laporan insiden terakhir mencatat pesan terenkripsi Caesar (Shift = 5) di dalam catatan server. Pecahkan tantangan pamungkas Bulan 3–4 ini!',
+        artifactLabel: 'Encrypted Incident Note (Caesar Shift 5):',
+        artifact: 'XRFSXFUF{pfijw_hdujw_xrfstfuf_2026}',
+        hint: 'Gunakan Caesar Cipher Decode dengan menggeser slider Shift ke angka 5.',
+        flag: 'SMANSAPA{kader_cyber_smansapa_2026}'
+      }
+    ];
+
+    function filterCtf(catKey) {
+      currentCtfFilter = catKey;
+      ['all', 'crypto', 'web', 'boss'].forEach(k => {
+        const btn = document.getElementById(`cfilter-${k}`);
+        if (!btn) return;
+        if (k === catKey) {
+          btn.className = 'px-2.5 py-1 rounded-lg bg-purple-500/20 text-purple-300 border border-purple-500/40 shrink-0';
+        } else {
+          btn.className = 'px-2.5 py-1 rounded-lg bg-slate-900 text-slate-400 border border-slate-800 hover:text-slate-200 shrink-0';
+        }
+      });
+      renderCtfChallenges();
+    }
+
+    function submitCtfFlag(id) {
+      const inputEl = document.getElementById(`ctf-input-${id}`);
+      const challenge = ctfChallenges.find(c => c.id === id);
+      if (!inputEl || !challenge) return;
+
+      const userFlag = inputEl.value.trim();
+      if (!userFlag) {
+        showToast('Input Kosong', 'Masukkan kode Flag berformat SMANSAPA{...} terlebih dahulu.', 'info');
+        return;
+      }
+
+      if (userFlag === challenge.flag) {
+        if (!appState.ctfSolved[id]) {
+          appState.ctfSolved[id] = true;
+          saveState34();
+          renderCtfChallenges();
+          showToast(`Flag #${id} Diterima!`, `Selamat! ${challenge.title} berhasil dipecahkan!`);
+        }
+      } else {
+        inputEl.classList.add('border-rose-500');
+        setTimeout(() => inputEl.classList.remove('border-rose-500'), 1200);
+        showToast('Flag Kurang Tepat', 'Periksa kembali huruf besar/kecil dan format SMANSAPA{...}.', 'info');
+      }
+    }
+
+    function loadToCyberChef(text) {
+      document.getElementById('cipher-input').value = text;
+      runCipherTool();
+      showToast('Dimuat ke CyberChef', 'Teks sandi telah dimasukkan ke alat dekoder di sebelah kiri.', 'info');
+    }
+
+    function renderCtfChallenges() {
+      const container = document.getElementById('ctf-list');
+      container.innerHTML = '';
+
+      const filtered = currentCtfFilter === 'all'
+        ? ctfChallenges
+        : ctfChallenges.filter(c => c.cat === currentCtfFilter);
+
+      filtered.forEach(c => {
+        const isSolved = appState.ctfSolved[c.id];
+        const card = document.createElement('div');
+        card.className = isSolved
+          ? 'p-4 rounded-xl bg-emerald-950/25 border border-emerald-500/40 transition-all'
+          : 'p-4 rounded-xl bg-slate-950/85 border border-slate-800 hover:border-slate-700 transition-all';
+
+        const escapedArtifact = escapeHtml(c.artifact);
+        const safeSingleLine = c.artifact.replace(/\n/g, ' ');
+
+        card.innerHTML = `
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 text-purple-300 border border-slate-800">${c.week}</span>
+            ${isSolved
+              ? '<span class="text-[10px] font-mono px-2.5 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 font-bold"><i class="fa-solid fa-check mr-1"></i>TERPECAHKAN</span>'
+              : '<span class="text-[10px] font-mono text-slate-500">Belum terpecahkan</span>'}
+          </div>
+
+          <h4 class="text-sm font-bold ${isSolved ? 'text-emerald-300' : 'text-white'}">${c.title}</h4>
+          <p class="text-xs text-slate-300 mt-1 leading-relaxed">${c.desc}</p>
+
+          <div class="mt-2.5 bg-[#070B14] border border-slate-800 rounded-lg p-2.5 font-mono text-xs">
+            <div class="flex items-center justify-between text-[11px] text-slate-400 mb-1">
+              <span>${c.artifactLabel}</span>
+              ${(c.cat === 'crypto' || c.id === 7)
+                ? `<button onclick='loadToCyberChef(${JSON.stringify(safeSingleLine)})' class="text-cyan-400 hover:text-cyan-300 text-[11px]"><i class="fa-solid fa-arrow-left mr-1"></i>Kirim ke CyberChef</button>`
+                : ''}
+            </div>
+            <pre class="text-amber-300 whitespace-pre-wrap break-all select-all">${escapedArtifact}</pre>
+          </div>
+
+          <div class="mt-2 text-[11px] font-mono text-cyan-300/90">
+            <i class="fa-solid fa-lightbulb text-amber-400 mr-1"></i> Petunjuk: ${c.hint}
+          </div>
+
+          <div class="mt-3 flex flex-col sm:flex-row gap-2">
+            <input type="text" id="ctf-input-${c.id}" value="${isSolved ? c.flag : ''}" ${isSolved ? 'readonly' : ''} placeholder="Masukkan SMANSAPA{...}" class="flex-1 bg-slate-900 border border-slate-700 rounded-lg px-3 py-1.5 text-xs font-mono ${isSolved ? 'text-emerald-300 border-emerald-500/40' : 'text-white'} focus:outline-none focus:border-emerald-400">
+            <button onclick="submitCtfFlag(${c.id})" ${isSolved ? 'disabled' : ''} class="px-4 py-1.5 rounded-lg text-xs font-bold ${isSolved ? 'bg-emerald-500/20 text-emerald-300 cursor-default' : 'bg-emerald-500 hover:bg-emerald-400 text-slate-950'} transition shrink-0">
+              ${isSolved ? '✓ Flag Sah' : 'Submit Flag'}
+            </button>
+          </div>
+        `;
+        container.appendChild(card);
+      });
+    }
+
+    /**
+     * 9. INISIALISASI SAAT HALAMAN DIMUAT
+     */
+    window.onload = function() {
+      renderMaterialCards();
+      renderQuiz3();
+      renderCtfChallenges();
+      updateProgressUI34();
+      switchTab(appState.activeTab || 'websec');
+    };
+  </script>
+</body>
+</html>
